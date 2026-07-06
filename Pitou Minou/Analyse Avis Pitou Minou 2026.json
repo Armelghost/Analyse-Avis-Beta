@@ -1,0 +1,2156 @@
+{
+    "Pitou Minou & Compagnons - Beloeil, 650 Serge Pepin (117), Beloeil": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Accueil et service de 1ere classe Translated by Google First-class welcome and service",
+                "aspect_exemple": "Accueil et service de 1ere classe",
+                "nuances": [
+                    "Les clients mentionnent un accueil et un service de première classe."
+                ]
+            },
+            {
+                "sous_theme": "Qualité du service",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Accueil et service de 1ere classe Translated by Google First-class welcome and service",
+                "aspect_exemple": "Accueil et service de 1ere classe",
+                "nuances": [
+                    "Les clients mentionnent un accueil et un service de première classe."
+                ]
+            },
+            {
+                "sous_theme": "Commandes spéciales / sur mesure",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "They have everything you could possibly need for your pet. The staff are very friendly and helpfull. If there's anything you need that they don't have, they are more than happy to see if they can order it for you or find a reasonable substitute. I highly recommend this store for stress free shopping",
+                "aspect_exemple": "If there's anything you need that they don't have, they are more than happy to see if they can order",
+                "nuances": [
+                    "Les clients apprécient la disponibilité des commandes sur mesure."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Super service et conseils ! Je recommande fortement : Translated by Google Excellent service and advice! I highly recommend them :",
+                "aspect_exemple": "conseils",
+                "nuances": [
+                    "Les clients mentionnent des conseils de qualité et un service apprécié."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "They have everything you could possibly need for your pet. The staff are very friendly and helpfull. If there's anything you need that they don't have, they are more than happy to see if they can order it for you or find a reasonable substitute. I highly recommend this store for stress free shopping",
+                "aspect_exemple": "They have everything you could possibly need for your pet",
+                "nuances": [
+                    "Les clients apprécient une large gamme de produits disponibles."
+                ]
+            },
+            {
+                "sous_theme": "Services additionnels",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "They have everything you could possibly need for your pet. The staff are very friendly and helpfull. If there's anything you need that they don't have, they are more than happy to see if they can order it for you or find a reasonable substitute. I highly recommend this store for stress free shopping",
+                "aspect_exemple": "their in-store promos",
+                "nuances": [
+                    "Les clients apprécient la disponibilité de nombreux services pour animaux."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons - Beloeil",
+        "rue": "650 Serge Pepin (117)",
+        "ville": "Beloeil",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons - Beloeil",
+            "rue": "650 Serge Pepin (117)",
+            "ville": "Beloeil",
+            "note_moyenne": 5.0,
+            "total_avis": 3,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 3,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 76.9,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Aylmer, 375 Chemin d'Aylmer A, Gatineau": {
+        "À améliorer": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 3,
+                "positif": 1,
+                "negatif": 2,
+                "neutre": 0,
+                "exemple": "If you want to remove negative reviews from your Google Business, contact me via my profile; my contact details are listed there. After work you can pay..",
+                "aspect_exemple": "If you want to remove negative reviews from your Google Business, contact me via my profile; my cont",
+                "nuances": [
+                    "Des clients signalent des avis négatifs supprimés après contact."
+                ]
+            }
+        ],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J'ai tout trouver ce que je cherchais et super sélection d'arbres a chat. Avec des employés qui sont heureux de nous aider merci beaucoup Translated by Google I found everything I was looking for, and a great selection of cat trees. The staff were happy to help, thank you very much!",
+                "aspect_exemple": "employés qui sont heureux de nous aider",
+                "nuances": [
+                    "Les clients mentionnent des employés serviables et une bonne sélection."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J'ai tout trouver ce que je cherchais et super sélection d'arbres a chat. Avec des employés qui sont heureux de nous aider merci beaucoup Translated by Google I found everything I was looking for, and a great selection of cat trees. The staff were happy to help, thank you very much!",
+                "aspect_exemple": "J'ai tout trouver ce que je cherchais",
+                "nuances": [
+                    "Les clients apprécient la disponibilité et la variété des produits."
+                ]
+            },
+            {
+                "sous_theme": "Variété des accessoires",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J'ai tout trouver ce que je cherchais et super sélection d'arbres a chat. Avec des employés qui sont heureux de nous aider merci beaucoup Translated by Google I found everything I was looking for, and a great selection of cat trees. The staff were happy to help, thank you very much!",
+                "aspect_exemple": "super sélection d'arbres a chat",
+                "nuances": [
+                    "Les clients apprécient une large sélection d'accessoires."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Aylmer",
+        "rue": "375 Chemin d'Aylmer A",
+        "ville": "Gatineau",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Aylmer",
+            "rue": "375 Chemin d'Aylmer A",
+            "ville": "Gatineau",
+            "note_moyenne": 5.0,
+            "total_avis": 4,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 4,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 80.8,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": "disgust"
+        }
+    },
+    "Pitou Minou & Compagnons Brossard, 8025 Boulevard Taschereau, Suite #E, Brossard": {
+        "À améliorer": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 3,
+                "positif": 1,
+                "negatif": 2,
+                "neutre": 0,
+                "exemple": "Mauvaise accueil et service. Comme plusieurs autres avis disent, on se sent comme si on dérangeait les employés. J ai toujours la même expérience malaisante avec le mr. à la caisse qui à l air plus que dépassé de travailler a cette place. Translated by Google Poor welcome and service. As several oth",
+                "aspect_exemple": "Mauvaise accueil et service",
+                "nuances": [
+                    "Des clients dénoncent un accueil et un service désagréables."
+                ]
+            }
+        ],
+        "À surveiller": [
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 2,
+                "positif": 1,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "Jeanna et Mikaela ont été de très sympathique conseillères et elles avaient littéralement réponses à toutes mes questions. Je me suis équipé pour ma petite chienne et les conseils de Jeanna ce samedi 30 mai ont été très très fructueux. J ai maintenant un ensemble parfait pour transporter ma petite M",
+                "exemple_positif": "Jeanna et Mikaela ont été de très sympathique conseillères et elles avaient littéralement réponses à toutes mes questions. Je me suis équipé pour ma petite chienne et les conseils de Jeanna ce samedi 30 mai ont été très très fructueux. J ai maintenant un ensemble parfait pour transporter ma petite M",
+                "exemple_negatif": "Mauvaise accueil et service. Comme plusieurs autres avis disent, on se sent comme si on dérangeait les employés. J ai toujours la même expérience malaisante avec le mr. à la caisse qui à l air plus que dépassé de travailler a cette place. Translated by Google Poor welcome and service. As several oth",
+                "aspect_exemple": "elles avaient littéralement réponses à toutes mes questions",
+                "aspect_exemple_positif": "elles avaient littéralement réponses à toutes mes questions",
+                "aspect_exemple_negatif": "le mr. à la caisse qui à l air plus que dépassé de travailler a cette place",
+                "nuances": [
+                    "Les avis sur le professionnalisme sont mitigés."
+                ]
+            },
+            {
+                "sous_theme": "Politique de retour / échange",
+                "count": 1,
+                "positif": 0,
+                "negatif": 0,
+                "neutre": 1,
+                "exemple": "",
+                "exemple_positif": "",
+                "exemple_negatif": "",
+                "aspect_exemple": "",
+                "aspect_exemple_positif": "",
+                "aspect_exemple_negatif": "",
+                "nuances": [
+                    "Avis partagés"
+                ]
+            }
+        ],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 3,
+                "positif": 2,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "Love this place. They have everything you need for your pets from food to toys, great prices and the staff is super friendly",
+                "aspect_exemple": "the staff is super friendly",
+                "nuances": [
+                    "Les clients apprécient un personnel accueillant et serviable."
+                ]
+            },
+            {
+                "sous_theme": "Conseil animalier",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Jeanna et Mikaela ont été de très sympathique conseillères et elles avaient littéralement réponses à toutes mes questions. Je me suis équipé pour ma petite chienne et les conseils de Jeanna ce samedi 30 mai ont été très très fructueux. J ai maintenant un ensemble parfait pour transporter ma petite M",
+                "aspect_exemple": "j ai eu d excellent conseil pour les treats et gâteries qui sont bonnes pour la santé",
+                "nuances": [
+                    "Les clients mentionnent des conseillères compétentes et disponibles."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Jeanna et Mikaela ont été de très sympathique conseillères et elles avaient littéralement réponses à toutes mes questions. Je me suis équipé pour ma petite chienne et les conseils de Jeanna ce samedi 30 mai ont été très très fructueux. J ai maintenant un ensemble parfait pour transporter ma petite M",
+                "aspect_exemple": "Jeanna et Mikaela ont été de très sympathique conseillères",
+                "nuances": [
+                    "Les clients apprécient des conseillères sympathiques et compétentes."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Love this place. They have everything you need for your pets from food to toys, great prices and the staff is super friendly",
+                "aspect_exemple": "They have everything you need for your pets from food to toys",
+                "nuances": [
+                    "Les clients apprécient une large gamme de produits disponibles."
+                ]
+            },
+            {
+                "sous_theme": "Rapport qualité-prix",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Love this place. They have everything you need for your pets from food to toys, great prices and the staff is super friendly",
+                "aspect_exemple": "great prices",
+                "nuances": [
+                    "Les clients apprécient les prix attractifs et la qualité."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Brossard",
+        "rue": "8025 Boulevard Taschereau, Suite #E",
+        "ville": "Brossard",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Brossard",
+            "rue": "8025 Boulevard Taschereau, Suite #E",
+            "ville": "Brossard",
+            "note_moyenne": 3.6,
+            "total_avis": 5,
+            "pct_positifs": 60.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 40.0,
+            "nb_positifs": 3,
+            "nb_neutres": 0,
+            "nb_negatifs": 2,
+            "intensite_emotionnelle_moy": 75.8,
+            "emotion_dominante": "disappointment",
+            "emotion_dominante_negatif": "disappointment"
+        }
+    },
+    "Pitou Minou & Compagnons Buckingham, 121 ave Lépine, Gatineau": {
+        "À améliorer": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 1,
+                "positif": 0,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "faites attention a vous et vos animaux! ma conjointe et notre chatte on ete attaquées par le gros chat du magasin! ma conjointe aura besoin de medication cause de la morsure de leur gros chat. mauvaise expérience! fini pour nous cet endroit Translated by Google Be careful with yourselves and your pe",
+                "aspect_exemple": "mauvaise expérience!",
+                "nuances": [
+                    "Des clients signalent une agression par un chat du magasin."
+                ]
+            },
+            {
+                "sous_theme": "Santé des animaux",
+                "count": 1,
+                "positif": 0,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "faites attention a vous et vos animaux! ma conjointe et notre chatte on ete attaquées par le gros chat du magasin! ma conjointe aura besoin de medication cause de la morsure de leur gros chat. mauvaise expérience! fini pour nous cet endroit Translated by Google Be careful with yourselves and your pe",
+                "aspect_exemple": "ma conjointe et notre chatte on ete attaquées par le gros chat du magasin",
+                "nuances": [
+                    "Des clients signalent des attaques d'animaux dans le magasin."
+                ]
+            }
+        ],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 5,
+                "positif": 5,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Belle endroit, les employées sont super acceuillants et gentil. Merci Translated by Google Beautiful place, the staff are super welcoming and kind. Thank you",
+                "aspect_exemple": "les employées sont super acceuillants et gentil",
+                "nuances": [
+                    "Les clients mentionnent un accueil chaleureux et aimable."
+                ]
+            },
+            {
+                "sous_theme": "Agencement / ambiance du magasin",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Belle endroit, les employées sont super acceuillants et gentil. Merci Translated by Google Beautiful place, the staff are super welcoming and kind. Thank you",
+                "aspect_exemple": "Belle endroit",
+                "nuances": [
+                    "Les clients apprécient l’ambiance agréable du magasin."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Courtois, bon inventaire Translated by Google Courteous, good inventory",
+                "aspect_exemple": "bon inventaire",
+                "nuances": [
+                    "Les clients mentionnent un bon inventaire."
+                ]
+            },
+            {
+                "sous_theme": "Propreté du magasin",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J adore ce magasin, grand, propre et les employés sont très accueillants, courtois et bien informé sur leurs produits. J ai adorée mon expérience je le recommande fortement. Translated by Google I love this store; it's large, clean, and the employees are very welcoming, courteous, and knowledgeable ",
+                "aspect_exemple": "propre",
+                "nuances": [
+                    "Les clients apprécient la propreté du magasin."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J adore ce magasin, grand, propre et les employés sont très accueillants, courtois et bien informé sur leurs produits. J ai adorée mon expérience je le recommande fortement. Translated by Google I love this store; it's large, clean, and the employees are very welcoming, courteous, and knowledgeable ",
+                "aspect_exemple": "bien informé sur leurs produits",
+                "nuances": [
+                    "Les clients mentionnent un personnel accueillant et compétent."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Buckingham",
+        "rue": "121 ave Lépine",
+        "ville": "Gatineau",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Buckingham",
+            "rue": "121 ave Lépine",
+            "ville": "Gatineau",
+            "note_moyenne": 4.43,
+            "total_avis": 7,
+            "pct_positifs": 85.7,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 14.3,
+            "nb_positifs": 6,
+            "nb_neutres": 0,
+            "nb_negatifs": 1,
+            "intensite_emotionnelle_moy": 75.0,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": "anger"
+        }
+    },
+    "Pitou Minou & Compagnons Candiac, 3 Bd de Sardaigne, Candiac": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Excellente expérience clientèle. Merci beaucoup! Translated by Google Excellent customer experience. Thank you very much!",
+                "aspect_exemple": "Excellente expérience clientèle",
+                "nuances": [
+                    "Les clients mentionnent une expérience clientèle positive."
+                ]
+            },
+            {
+                "sous_theme": "Accueil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Kind, knowledgeable and modest pricing. Great care of our furry little friends when grooming and nail clipping.",
+                "aspect_exemple": "Kind",
+                "nuances": [
+                    "Les clients apprécient un accueil aimable et des prix modérés."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Excellente expérience. Le magasin est propre et bien organisé. Emily était extrêmement gentille et professionnelle. Elle a répondu à toutes mes questions et m a donné de très bons conseils. Translated by Google Excellent experience. The store is clean and well-organized. Emily was extremely kind and",
+                "aspect_exemple": "Elle a répondu à toutes mes questions et m a donné de très bons conseils",
+                "nuances": [
+                    "Les clients apprécient un accueil professionnel et des conseils personnalisés."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Kind, knowledgeable and modest pricing. Great care of our furry little friends when grooming and nail clipping.",
+                "aspect_exemple": "knowledgeable",
+                "nuances": [
+                    "Les clients apprécient la gentillesse et les prix modérés."
+                ]
+            },
+            {
+                "sous_theme": "Conseil animalier",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Emily has very good knowledge about dogs, she recommended certain puzzles to tired out my dog.. I tried it and my dog was absolutely exhausted. Thank you Emily!",
+                "aspect_exemple": "Emily has very good knowledge about dogs",
+                "nuances": [
+                    "Les clients apprécient les conseils personnalisés pour fatiguer leur chien."
+                ]
+            },
+            {
+                "sous_theme": "Propreté du magasin",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Excellente expérience. Le magasin est propre et bien organisé. Emily était extrêmement gentille et professionnelle. Elle a répondu à toutes mes questions et m a donné de très bons conseils. Translated by Google Excellent experience. The store is clean and well-organized. Emily was extremely kind and",
+                "aspect_exemple": "Le magasin est propre et bien organisé",
+                "nuances": [
+                    "Les clients apprécient la propreté et l'organisation du magasin."
+                ]
+            },
+            {
+                "sous_theme": "Rapport qualité-prix",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Kind, knowledgeable and modest pricing. Great care of our furry little friends when grooming and nail clipping.",
+                "aspect_exemple": "modest pricing",
+                "nuances": [
+                    "Les clients apprécient des prix modérés et un service attentionné."
+                ]
+            },
+            {
+                "sous_theme": "Service de toilettage",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Kind, knowledgeable and modest pricing. Great care of our furry little friends when grooming and nail clipping.",
+                "aspect_exemple": "Great care of our furry little friends when grooming and nail clipping",
+                "nuances": [
+                    "Les clients apprécient la gentillesse et les prix modérés."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Candiac",
+        "rue": "3 Bd de Sardaigne",
+        "ville": "Candiac",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Candiac",
+            "rue": "3 Bd de Sardaigne",
+            "ville": "Candiac",
+            "note_moyenne": 5.0,
+            "total_avis": 6,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 6,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 75.8,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Cantley, 468 Montée de la Source, Cantley": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 9,
+                "positif": 9,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Très beau et grand magasin, propre et ordonné. Très bon service, employés courtois et amicaux. Translated by Google A very nice and large store, clean and tidy. Very good service, courteous and friendly employees.",
+                "aspect_exemple": "employés courtois et amicaux",
+                "nuances": [
+                    "Les clients apprécient un service courtois et amical."
+                ]
+            },
+            {
+                "sous_theme": "Qualité du service",
+                "count": 9,
+                "positif": 9,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J'adore. Service impeccable, les employés sont A1. Jamais été déçu. Elles savent de quoi elles parlent. Beau magasin bien entretenu. Propre et on y trouve de tout pour tout les budgets. Translated by Google I love it. Impeccable service, the employees are top-notch. Never been disappointed. They kno",
+                "aspect_exemple": "Service impeccable",
+                "nuances": [
+                    "Les clients apprécient un service impeccable et des employés compétents."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 7,
+                "positif": 7,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J'adore. Service impeccable, les employés sont A1. Jamais été déçu. Elles savent de quoi elles parlent. Beau magasin bien entretenu. Propre et on y trouve de tout pour tout les budgets. Translated by Google I love it. Impeccable service, the employees are top-notch. Never been disappointed. They kno",
+                "aspect_exemple": "les employés sont A1",
+                "nuances": [
+                    "Les clients mentionnent un service professionnel et compétent."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 5,
+                "positif": 5,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J'adore. Service impeccable, les employés sont A1. Jamais été déçu. Elles savent de quoi elles parlent. Beau magasin bien entretenu. Propre et on y trouve de tout pour tout les budgets. Translated by Google I love it. Impeccable service, the employees are top-notch. Never been disappointed. They kno",
+                "aspect_exemple": "on y trouve de tout pour tout les budgets",
+                "nuances": [
+                    "Les clients apprécient la disponibilité constante des produits."
+                ]
+            },
+            {
+                "sous_theme": "Propreté du magasin",
+                "count": 5,
+                "positif": 5,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J'adore. Service impeccable, les employés sont A1. Jamais été déçu. Elles savent de quoi elles parlent. Beau magasin bien entretenu. Propre et on y trouve de tout pour tout les budgets. Translated by Google I love it. Impeccable service, the employees are top-notch. Never been disappointed. They kno",
+                "aspect_exemple": "Beau magasin bien entretenu",
+                "nuances": [
+                    "Les clients mentionnent un magasin propre et bien entretenu."
+                ]
+            },
+            {
+                "sous_theme": "Conseil animalier",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J'adore. Service impeccable, les employés sont A1. Jamais été déçu. Elles savent de quoi elles parlent. Beau magasin bien entretenu. Propre et on y trouve de tout pour tout les budgets. Translated by Google I love it. Impeccable service, the employees are top-notch. Never been disappointed. They kno",
+                "aspect_exemple": "Elles savent de quoi elles parlent",
+                "nuances": [
+                    "Les clients apprécient un service compétent et un magasin propre."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Service et conseils toujours souriant. Excellent choix pour tous les compagnons de compagnie... Translated by Google Always friendly service and advice. An excellent choice for all companion animals...",
+                "aspect_exemple": "Service et conseils toujours souriant",
+                "nuances": [
+                    "Les clients apprécient les conseils souriants et de qualité."
+                ]
+            },
+            {
+                "sous_theme": "Agencement / ambiance du magasin",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Bon service, belle variété de produits, bien rangé, certains produits canadiens. Translated by Google Good service, nice variety of products, well organized, some Canadian products.",
+                "aspect_exemple": "bien rangé",
+                "nuances": [
+                    "Les clients apprécient un magasin bien rangé et organisé."
+                ]
+            },
+            {
+                "sous_theme": "Ambiance générale",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "First time in here got myself a Little card for points! Love this spot the staff was really nice! I was served by Océane, she was really professional and nice. Great staff ambiance they all look happy and devoted. I will be back for sure!",
+                "aspect_exemple": "Great staff ambiance they all look happy and devoted",
+                "nuances": [
+                    "Les clients mentionnent un personnel professionnel et agréable."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Knowledgeable people always ready to help",
+                "aspect_exemple": "always ready to help",
+                "nuances": [
+                    "Les clients mentionnent une équipe toujours prête à aider."
+                ]
+            },
+            {
+                "sous_theme": "Produits locaux (québec/canada)",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Bon service, belle variété de produits, bien rangé, certains produits canadiens. Translated by Google Good service, nice variety of products, well organized, some Canadian products.",
+                "aspect_exemple": "certains produits canadiens",
+                "nuances": [
+                    "Les clients apprécient la variété de produits canadiens."
+                ]
+            },
+            {
+                "sous_theme": "Programme de fidélité",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "First time in here got myself a Little card for points! Love this spot the staff was really nice! I was served by Océane, she was really professional and nice. Great staff ambiance they all look happy and devoted. I will be back for sure!",
+                "aspect_exemple": "got myself a Little card for points!",
+                "nuances": [
+                    "Les clients apprécient la carte de fidélité et le professionnalisme."
+                ]
+            },
+            {
+                "sous_theme": "Qualité de la nourriture",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Je tiens vraiment à souligner le service exceptionnel que j ai reçu. La représentante était tellement enjouée et souriante, ça paraît tout de suite qu elle aime ce qu elle fait. Elle a pris le temps de bien me conseiller et grâce à elle, j ai trouvé les produits parfaits pour mon chat. Honnêtement, ",
+                "aspect_exemple": "mon petit M",
+                "nuances": [
+                    "Les clients apprécient la qualité de la nourriture."
+                ]
+            },
+            {
+                "sous_theme": "Services additionnels",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Employés sympathiques et qui connaissent leurs produits. On m a aussi aidé à plusieurs reprises pour apporter mes achats dans ma voiture ! Endroit super propre et accueillant. Beaucoup de diversité de produits Je recommande à 110 Translated by Google Friendly staff who know their products. They even",
+                "aspect_exemple": "On m a aussi aidé à plusieurs reprises pour apporter mes achats dans ma voiture !",
+                "nuances": [
+                    "Les clients apprécient l'aide pour porter leurs achats."
+                ]
+            },
+            {
+                "sous_theme": "Stationnement",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Great location",
+                "aspect_exemple": "Great location",
+                "nuances": [
+                    "Les clients apprécient un accès facile au stationnement."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Cantley",
+        "rue": "468 Montée de la Source",
+        "ville": "Cantley",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Cantley",
+            "rue": "468 Montée de la Source",
+            "ville": "Cantley",
+            "note_moyenne": 5.0,
+            "total_avis": 17,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 17,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 74.3,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Chambly, 3700 Bd Fréchette suite 101, Chambly": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Conseil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Bien conseillé- beaucoup de choix de nourriture, je recommande Translated by Google Good advice - lots of food choices, I recommend it",
+                "aspect_exemple": "Bien conseillé",
+                "nuances": [
+                    "Les clients apprécient les conseils et le choix alimentaire."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Bien conseillé- beaucoup de choix de nourriture, je recommande Translated by Google Good advice - lots of food choices, I recommend it",
+                "aspect_exemple": "beaucoup de choix de nourriture",
+                "nuances": [
+                    "Les clients apprécient un large choix de nourriture."
+                ]
+            },
+            {
+                "sous_theme": "Qualité du service",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Quelle belle entreprise. Translated by Google What a great company.",
+                "aspect_exemple": "Quelle belle entreprise",
+                "nuances": [
+                    "Les clients mentionnent une entreprise de qualité."
+                ]
+            },
+            {
+                "sous_theme": "Accueil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Bel accueil, bons conseils et beaucoup de choix! Je recommande! Translated by Google A warm welcome, great advice and lots of choice! I recommend it!",
+                "aspect_exemple": "Bel accueil",
+                "nuances": [
+                    "Les clients mentionnent un accueil chaleureux et des conseils utiles."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Vraiment un bel endroit. J ai été super bien servie, ils connaissent vraiment leur sujet. Je vous recommande d acheter ici, vous allez être bien servie. Translated by Google A truly lovely place. I received excellent service; they really know their stuff. I recommend shopping here; you'll be well ta",
+                "aspect_exemple": "ils connaissent vraiment leur sujet",
+                "nuances": [
+                    "Les clients apprécient un service expert et personnalisé."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Chambly",
+        "rue": "3700 Bd Fréchette suite 101",
+        "ville": "Chambly",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Chambly",
+            "rue": "3700 Bd Fréchette suite 101",
+            "ville": "Chambly",
+            "note_moyenne": 5.0,
+            "total_avis": 4,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 4,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 66.9,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Châteauguay, 72 Boulevard Saint-Jean-Baptiste, Châteauguay": {
+        "À améliorer": [
+            {
+                "sous_theme": "Politique de retour / échange",
+                "count": 2,
+                "positif": 0,
+                "negatif": 2,
+                "neutre": 0,
+                "exemple": "Very bad customer service service. They do not honour their return policy written on the back of their receipt! Refused to give me the name of the person on the phone refusing my exchange for my complaint!! Dishonest, disrespectful.",
+                "aspect_exemple": "They do not honour their return policy written on the back of their receipt",
+                "nuances": [
+                    "Des clients signalent un non-respect de la politique de retour."
+                ]
+            },
+            {
+                "sous_theme": "Communication claire",
+                "count": 1,
+                "positif": 0,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "Very bad customer service service. They do not honour their return policy written on the back of their receipt! Refused to give me the name of the person on the phone refusing my exchange for my complaint!! Dishonest, disrespectful.",
+                "aspect_exemple": "Refused to give me the name of the person on the phone refusing my exchange for my complaint",
+                "nuances": [
+                    "Des clients dénoncent le non-respect de la politique de retour."
+                ]
+            },
+            {
+                "sous_theme": "Programme de fidélité",
+                "count": 1,
+                "positif": 0,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "The reason I'm giving this place a 1 star is simple I had a bad weirdest experience ever today. The same girl that sold me this place and has been giving me a great service provided me the worst experience and I will never return to this place again. I bought a plastic water fountain 6 days ago from",
+                "aspect_exemple": "I lost that accumulated 10 from the points I collected",
+                "nuances": [
+                    "Des clients critiquent une expérience étrange avec une vendeuse."
+                ]
+            }
+        ],
+        "À surveiller": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 4,
+                "positif": 2,
+                "negatif": 2,
+                "neutre": 0,
+                "exemple": "Très bon service Translated by Google Excellent service",
+                "exemple_positif": "Très bon service Translated by Google Excellent service",
+                "exemple_negatif": "Very bad customer service service. They do not honour their return policy written on the back of their receipt! Refused to give me the name of the person on the phone refusing my exchange for my complaint!! Dishonest, disrespectful.",
+                "aspect_exemple": "Très bon service",
+                "aspect_exemple_positif": "Très bon service",
+                "aspect_exemple_negatif": "Very bad customer service service",
+                "nuances": [
+                    "Les avis sur la qualité du service sont partagés."
+                ]
+            }
+        ],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 5,
+                "positif": 4,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "Came in worried, left relieved with products that can help my pet. Audrey was very knowledgeable and rapidly addressed my concerns. She was very welcoming and had an amazing energy! Thank you Audrey, i will definitely be coming back",
+                "aspect_exemple": "She was very welcoming and had an amazing energy",
+                "nuances": [
+                    "Les clients apprécient un accueil rassurant et des conseils avisés."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 4,
+                "positif": 4,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "It shows when someone loves their job. She took the time to explain and try on different things with my dog. They also carry a wide variety of products Will definitely be going there more regularly. Keep up the great work!",
+                "aspect_exemple": "She took the time to explain and try on different things with my dog",
+                "nuances": [
+                    "Les clients apprécient des conseils personnalisés et attentifs."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 4,
+                "positif": 3,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "Came in worried, left relieved with products that can help my pet. Audrey was very knowledgeable and rapidly addressed my concerns. She was very welcoming and had an amazing energy! Thank you Audrey, i will definitely be coming back",
+                "aspect_exemple": "Audrey was very knowledgeable and rapidly addressed my concerns",
+                "nuances": [
+                    "Les clients apprécient des conseils experts et rassurants."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "It shows when someone loves their job. She took the time to explain and try on different things with my dog. They also carry a wide variety of products Will definitely be going there more regularly. Keep up the great work!",
+                "aspect_exemple": "They also carry a wide variety of products",
+                "nuances": [
+                    "Les clients apprécient une large variété de produits disponibles."
+                ]
+            },
+            {
+                "sous_theme": "Rapport qualité-prix",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Vous serez très bien reçu. Les prix sont compétitifs. C est ma boutique préférée pour les besoins de mes deux Bengales. Translated by Google You will be very well received. The prices are competitive. It's my favorite shop for all my Bengal cat needs.",
+                "aspect_exemple": "Les prix sont compétitifs",
+                "nuances": [
+                    "Les clients apprécient des prix compétitifs."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Châteauguay",
+        "rue": "72 Boulevard Saint-Jean-Baptiste",
+        "ville": "Châteauguay",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Châteauguay",
+            "rue": "72 Boulevard Saint-Jean-Baptiste",
+            "ville": "Châteauguay",
+            "note_moyenne": 4.18,
+            "total_avis": 11,
+            "pct_positifs": 81.8,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 18.2,
+            "nb_positifs": 9,
+            "nb_neutres": 0,
+            "nb_negatifs": 2,
+            "intensite_emotionnelle_moy": 80.2,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": "anger"
+        }
+    },
+    "Pitou Minou & Compagnons Hudson, 3232 Route Harwood, Vaudreuil-Dorion": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 4,
+                "positif": 4,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Belle place ou aller pour vos animaux Translated by Google Great place to go for your pets",
+                "aspect_exemple": "Belle place ou aller pour vos animaux",
+                "nuances": [
+                    "Les clients apprécient un lieu adapté pour leurs animaux."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Very friendly and knowledgeable staff! They have anything and everything you'd need for your fur babies! 100 recommended",
+                "aspect_exemple": "They have anything and everything you'd need for your fur babies",
+                "nuances": [
+                    "Les clients apprécient la grande variété de produits disponibles."
+                ]
+            },
+            {
+                "sous_theme": "Accueil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Very friendly and knowledgeable staff! They have anything and everything you'd need for your fur babies! 100 recommended",
+                "aspect_exemple": "Very friendly and knowledgeable staff",
+                "nuances": [
+                    "Les clients mentionnent un personnel accueillant et compétent."
+                ]
+            },
+            {
+                "sous_theme": "Conseil animalier",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Best store, best selection best service. The manager is extremely knowledgeable, helped me solve my dog s liver issues that they vet next door couldn t seem to help!",
+                "aspect_exemple": "The manager is extremely knowledgeable, helped me solve my dog s liver issues",
+                "nuances": [
+                    "Les clients mentionnent des conseils experts pour la santé animale."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Contente d avoir une aussi belle animalerie près de chez moi! Coleman m a donné de bons conseils, merci Translated by Google So glad to have such a great pet shop near me! Coleman gave me some great advice, thank you",
+                "aspect_exemple": "Coleman m a donné de bons conseils",
+                "nuances": [
+                    "Les clients apprécient les conseils personnalisés de Coleman."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Very friendly and knowledgeable staff! They have anything and everything you'd need for your fur babies! 100 recommended",
+                "aspect_exemple": "Very friendly and knowledgeable staff",
+                "nuances": [
+                    "Les clients mentionnent un personnel amical et compétent."
+                ]
+            },
+            {
+                "sous_theme": "Rapport qualité-prix",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We've been happy with the service, selection and prices!",
+                "aspect_exemple": "prices",
+                "nuances": [
+                    "Les clients apprécient le rapport qualité-prix."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Hudson",
+        "rue": "3232 Route Harwood",
+        "ville": "Vaudreuil-Dorion",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Hudson",
+            "rue": "3232 Route Harwood",
+            "ville": "Vaudreuil-Dorion",
+            "note_moyenne": 5.0,
+            "total_avis": 6,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 6,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 72.9,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Hull, 1160 Boulevard Saint-Joseph, Gatineau": {
+        "À améliorer": [],
+        "À surveiller": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 6,
+                "positif": 3,
+                "negatif": 3,
+                "neutre": 0,
+                "exemple": "super service",
+                "exemple_positif": "super service",
+                "exemple_negatif": "If you want to remove negative reviews from your Google Business, contact me via my profile; my contact details are listed there. After work you can pay..",
+                "aspect_exemple": "super service",
+                "aspect_exemple_positif": "super service",
+                "aspect_exemple_negatif": "If you want to remove negative reviews from your Google Business, contact me via my profile; my contact details are listed there. After work you can pay..",
+                "nuances": [
+                    "Les avis sur la qualité du service sont mitigés."
+                ]
+            }
+        ],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 4,
+                "positif": 4,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Staff is very friendly and always give my dog treats when we go there. They have a large variety of toys, treats, leashes and food. They also carry fish equipment and lots for cats",
+                "aspect_exemple": "Staff is very friendly",
+                "nuances": [
+                    "Les clients apprécient la gentillesse du personnel et les friandises."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Je vais toujours à cette endroit pour la nourritures de mon chien et ses petites gâteries. Le personnel est très sympathique et professionnel. Accueil très chaleureuse et pour des conseils, ils ont toujours une solutions. Je le recommande à tout le monde. Translated by Google I always go to this pla",
+                "aspect_exemple": "pour des conseils, ils ont toujours une solutions",
+                "nuances": [
+                    "Les clients apprécient la sympathie et le professionnalisme du personnel."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Nous avons acheter un manteau pour notre chien est les service et 1. Les préposé son très professionnel et accueillent . Merci à l'équipe. Translated by Google We bought a coat for our dog and the service was top-notch. The staff were very professional and welcoming. Thank you to the team!",
+                "aspect_exemple": "Nous avons acheter un manteau pour notre chien est les service et 1",
+                "nuances": [
+                    "Les clients mentionnent un personnel professionnel et accueillant."
+                ]
+            },
+            {
+                "sous_theme": "Ambiance générale",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Super Service, je me suis fait accompagner et conseiller tout au long de ma visite. C est ma nouvelle animalerie préférée! Le service est professionnel et donne une ambiance chaleureuse au magasin. Translated by Google Excellent service! I received assistance and advice throughout my visit. This is ",
+                "aspect_exemple": "donne une ambiance chaleureuse au magasin",
+                "nuances": [
+                    "Les clients apprécient un service professionnel et un accompagnement personnalisé."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Staff is very friendly and always give my dog treats when we go there. They have a large variety of toys, treats, leashes and food. They also carry fish equipment and lots for cats",
+                "aspect_exemple": "They have a large variety of toys, treats, leashes and food",
+                "nuances": [
+                    "Les clients apprécient la grande variété de produits disponibles."
+                ]
+            },
+            {
+                "sous_theme": "Services additionnels",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Staff is very friendly and always give my dog treats when we go there. They have a large variety of toys, treats, leashes and food. They also carry fish equipment and lots for cats",
+                "aspect_exemple": "always give my dog treats when we go there",
+                "nuances": [
+                    "Les clients apprécient les friandises offertes par le personnel."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Hull",
+        "rue": "1160 Boulevard Saint-Joseph",
+        "ville": "Gatineau",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Hull",
+            "rue": "1160 Boulevard Saint-Joseph",
+            "ville": "Gatineau",
+            "note_moyenne": 5.0,
+            "total_avis": 10,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 10,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 83.2,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": "disgust"
+        }
+    },
+    "Pitou Minou & Compagnons Le Plateau, 4528 Boul. St-Laurent, Montreal": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 3,
+                "positif": 2,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "Le service est impeccable et les prix sont raisonnables. Je travaille en face donc très pratique pour faire plaisir à mon Pug. Translated by Google The service is impeccable and the prices are reasonable. I work across the street, so it's very convenient for treating my Pug.",
+                "aspect_exemple": "Le service est impeccable",
+                "nuances": [
+                    "Les clients apprécient un service impeccable et des prix raisonnables."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "They have what we need, we're regular customers. Very kinda staff",
+                "aspect_exemple": "They have what we need",
+                "nuances": [
+                    "Les clients apprécient la disponibilité des produits souhaités."
+                ]
+            },
+            {
+                "sous_theme": "Accueil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "They have what we need, we're regular customers. Very kinda staff",
+                "aspect_exemple": "Very kinda staff",
+                "nuances": [
+                    "Les clients apprécient un accueil chaleureux et un personnel serviable."
+                ]
+            },
+            {
+                "sous_theme": "Rapport qualité-prix",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Le service est impeccable et les prix sont raisonnables. Je travaille en face donc très pratique pour faire plaisir à mon Pug. Translated by Google The service is impeccable and the prices are reasonable. I work across the street, so it's very convenient for treating my Pug.",
+                "aspect_exemple": "les prix sont raisonnables",
+                "nuances": [
+                    "Les clients apprécient un bon rapport qualité-prix."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Le Plateau",
+        "rue": "4528 Boul. St-Laurent",
+        "ville": "Montreal",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Le Plateau",
+            "rue": "4528 Boul. St-Laurent",
+            "ville": "Montreal",
+            "note_moyenne": 5.0,
+            "total_avis": 4,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 4,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 80.0,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": "disgust"
+        }
+    },
+    "Pitou Minou & Compagnons Outaouais, 425 Boulevard La Verendrye Est, Gatineau": {
+        "À améliorer": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 3,
+                "positif": 1,
+                "negatif": 2,
+                "neutre": 0,
+                "exemple": "If you want to remove negative reviews from your Google Business, contact me via my profile; my contact details are listed there. After work you can pay..",
+                "aspect_exemple": "If you want to remove negative reviews from your Google Business, contact me via my profile; my cont",
+                "nuances": [
+                    "Des clients signalent des avis négatifs supprimés après contact."
+                ]
+            }
+        ],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Gen is the best employee! She is always so kind and sweet and really cares about your animals. She greets you with a smile and is super efficient woth her consults. Thank you for your hard work, keep it up!",
+                "aspect_exemple": "Gen is the best employee! She is always so kind and sweet and really cares about your animals",
+                "nuances": [
+                    "Les clients mentionnent un accueil chaleureux et souriant."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Gen is the best employee! She is always so kind and sweet and really cares about your animals. She greets you with a smile and is super efficient woth her consults. Thank you for your hard work, keep it up!",
+                "aspect_exemple": "super efficient woth her consults",
+                "nuances": [
+                    "Les clients apprécient la gentillesse et l'efficacité du personnel."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Super animalerie. Le personnel est formé et répond à nos questions de manière professionnelle. De loin notre boutique pour animaux préférée dans la région. Les lieux sont propres et bien entretenus. On y retrouve des produits de qualité. Je recommande à tous ! Translated by Google Fantastic pet shop",
+                "aspect_exemple": "Le personnel est formé et répond à nos questions de manière professionnelle",
+                "nuances": [
+                    "Les clients apprécient un personnel formé et professionnel."
+                ]
+            },
+            {
+                "sous_theme": "Propreté du magasin",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Super animalerie. Le personnel est formé et répond à nos questions de manière professionnelle. De loin notre boutique pour animaux préférée dans la région. Les lieux sont propres et bien entretenus. On y retrouve des produits de qualité. Je recommande à tous ! Translated by Google Fantastic pet shop",
+                "aspect_exemple": "Les lieux sont propres et bien entretenus",
+                "nuances": [
+                    "Les clients apprécient la propreté du magasin."
+                ]
+            },
+            {
+                "sous_theme": "Qualité produit",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Super animalerie. Le personnel est formé et répond à nos questions de manière professionnelle. De loin notre boutique pour animaux préférée dans la région. Les lieux sont propres et bien entretenus. On y retrouve des produits de qualité. Je recommande à tous ! Translated by Google Fantastic pet shop",
+                "aspect_exemple": "On y retrouve des produits de qualité",
+                "nuances": [
+                    "Les clients mentionnent un personnel formé et professionnel."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Outaouais",
+        "rue": "425 Boulevard La Verendrye Est",
+        "ville": "Gatineau",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Outaouais",
+            "rue": "425 Boulevard La Verendrye Est",
+            "ville": "Gatineau",
+            "note_moyenne": 5.0,
+            "total_avis": 6,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 6,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 83.0,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": "disgust"
+        }
+    },
+    "Pitou Minou & Compagnons Queen Mary, 5326 Chemin Queen Mary, Montréal": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "This is such a nice, friendly pet store with a great variety of products for our furry friends. The staff and owner are incredibly helpful they always take the time to give good advice if you're not sure what to get. Whether you're shopping for food, toys, or supplies, they make sure you leave with ",
+                "aspect_exemple": "great variety of products for our furry friends",
+                "nuances": [
+                    "Les clients apprécient la grande variété de produits disponibles."
+                ]
+            },
+            {
+                "sous_theme": "Qualité du service",
+                "count": 3,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 2,
+                "exemple": "Absolutely amazing service! My dog always comes home looking spotless, happy, and well cared for. The staff are friendly, professional, and truly passionate about animals. Their attention to detail and gentle approach make all the difference. It s such a great feeling knowing my dog is in caring and",
+                "aspect_exemple": "Absolutely amazing service!",
+                "nuances": [
+                    "Les clients mentionnent un service professionnel et attentionné."
+                ]
+            },
+            {
+                "sous_theme": "Accueil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "This is such a nice, friendly pet store with a great variety of products for our furry friends. The staff and owner are incredibly helpful they always take the time to give good advice if you're not sure what to get. Whether you're shopping for food, toys, or supplies, they make sure you leave with ",
+                "aspect_exemple": "This is such a nice, friendly pet store",
+                "nuances": [
+                    "Les clients apprécient un accueil chaleureux et serviable."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "This is such a nice, friendly pet store with a great variety of products for our furry friends. The staff and owner are incredibly helpful they always take the time to give good advice if you're not sure what to get. Whether you're shopping for food, toys, or supplies, they make sure you leave with ",
+                "aspect_exemple": "they always take the time to give good advice if you're not sure what to get",
+                "nuances": [
+                    "Les clients apprécient l'aide du personnel et du propriétaire."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Absolutely amazing service! My dog always comes home looking spotless, happy, and well cared for. The staff are friendly, professional, and truly passionate about animals. Their attention to detail and gentle approach make all the difference. It s such a great feeling knowing my dog is in caring and",
+                "aspect_exemple": "The staff are friendly, professional, and truly passionate about animals",
+                "nuances": [
+                    "Les clients mentionnent un service professionnel et attentionné."
+                ]
+            },
+            {
+                "sous_theme": "Service de toilettage",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Absolutely amazing service! My dog always comes home looking spotless, happy, and well cared for. The staff are friendly, professional, and truly passionate about animals. Their attention to detail and gentle approach make all the difference. It s such a great feeling knowing my dog is in caring and",
+                "aspect_exemple": "My dog always comes home looking spotless, happy, and well cared for",
+                "nuances": [
+                    "Les clients apprécient un service professionnel et attentionné."
+                ]
+            },
+            {
+                "sous_theme": "Services additionnels",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Huge store with a massive selection. The staff are so welcoming and friendly, and helped me very diligently with making the custom tag engraving just right for me :",
+                "aspect_exemple": "helped me very diligently with making the custom tag engraving just right for me",
+                "nuances": [
+                    "Les clients apprécient l'aide pour la gravure personnalisée."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Queen Mary",
+        "rue": "5326 Chemin Queen Mary",
+        "ville": "Montréal",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Queen Mary",
+            "rue": "5326 Chemin Queen Mary",
+            "ville": "Montréal",
+            "note_moyenne": 5.0,
+            "total_avis": 6,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 6,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 74.2,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Repentigny, 173 Rue Notre-Dame, Local 6, Repentigny": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 29,
+                "positif": 29,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Service amical et impeccable Translated by Google Friendly and impeccable service",
+                "aspect_exemple": "Service amical et impeccable",
+                "nuances": [
+                    "Les clients mentionnent un service amical et impeccable."
+                ]
+            },
+            {
+                "sous_theme": "Accueil client",
+                "count": 22,
+                "positif": 22,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Wow les proprios sont adorables !! Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe humide et est ressorti chien distingué! Je recommande ce commerce x1000 Translated by Google Wow, the owners are lovely!! And Maude at the grooming salon is a gem! ",
+                "aspect_exemple": "Wow les proprios sont adorables !!",
+                "nuances": [
+                    "Les clients mentionnent la gentillesse du personnel d'accueil."
+                ]
+            },
+            {
+                "sous_theme": "Service de toilettage",
+                "count": 21,
+                "positif": 21,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Wow les proprios sont adorables !! Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe humide et est ressorti chien distingué! Je recommande ce commerce x1000 Translated by Google Wow, the owners are lovely!! And Maude at the grooming salon is a gem! ",
+                "aspect_exemple": "Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe",
+                "nuances": [
+                    "Les clients apprécient le travail de la toiletteuse Maude."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 9,
+                "positif": 9,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Patrick, le propriétaire, et sa conjointe sont très aimables. Aucune vente a pression , Si vous avez des questions, il prendra le temps de se renseigner au lieu de dire n'importe quoi. Nous avons un lapin et deux Kakarrikies, tous les produits nécessaires à leur entretien se trouvent la bas Translat",
+                "aspect_exemple": "Si vous avez des questions, il prendra le temps de se renseigner au lieu de dire n'importe quoi",
+                "nuances": [
+                    "Les clients apprécient des conseils sans pression et personnalisés."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 9,
+                "positif": 9,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Une équipe de passionnés et dynamiques! Translated by Google A team of passionate and dynamic people!",
+                "aspect_exemple": "Une équipe de passionnés et dynamiques!",
+                "nuances": [
+                    "Les clients mentionnent une équipe passionnée et dynamique."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 6,
+                "positif": 6,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Patrick, le propriétaire, et sa conjointe sont très aimables. Aucune vente a pression , Si vous avez des questions, il prendra le temps de se renseigner au lieu de dire n'importe quoi. Nous avons un lapin et deux Kakarrikies, tous les produits nécessaires à leur entretien se trouvent la bas Translat",
+                "aspect_exemple": "tous les produits nécessaires à leur entretien se trouvent la bas",
+                "nuances": [
+                    "Les clients mentionnent un accueil aimable sans pression."
+                ]
+            },
+            {
+                "sous_theme": "Conseil animalier",
+                "count": 4,
+                "positif": 4,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Super service chez Pitou Minou Compagnons ! C est devenu notre place de confiance pour notre petite Bailey. On se sent toujours bien accueillis et surtout, on voit à quel point l équipe aime réellement les animaux. Maude est incroyable avec Bailey, on sent qu elle est entre bonnes mains à chaque vis",
+                "aspect_exemple": "Maude est incroyable avec Bailey, on sent qu elle est entre bonnes mains à chaque visite",
+                "nuances": [
+                    "Les clients apprécient l'accueil chaleureux et la confiance."
+                ]
+            },
+            {
+                "sous_theme": "Ambiance générale",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Bonjour Je suis allez aujourd hui pour une tonte pour mon chat wow quel service Maude qui a fait le toilettage est une perle et que dire du propriétaire une personne chaleureuse un endroit très sympathique avec une super belle ambiance Je suis entièrement satisfaite un gros merci Sylvie et Roxy Tran",
+                "aspect_exemple": "un endroit très sympathique avec une super belle ambiance",
+                "nuances": [
+                    "Les clients apprécient la gentillesse du personnel."
+                ]
+            },
+            {
+                "sous_theme": "Agencement / ambiance du magasin",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Je suis impressionné par leur accueil chaleureux et leur sourire constant . Ma chienne a été bien gâtée. Les tarifs pour le toilettage sont avantageux. Le Magasin est spacieux, offrant une variété étendue de jouets et autres articles.Je recommande cet endroit . Translated by Google I was impressed b",
+                "aspect_exemple": "Le Magasin est spacieux, offrant une variété étendue de jouets et autres articles",
+                "nuances": [
+                    "Les clients apprécient l'accueil chaleureux et souriant."
+                ]
+            },
+            {
+                "sous_theme": "Propreté du magasin",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Le magasin est vraiment très beau et d une propreté impeccable. Les propriétaires sont très accueillants. On voit clairement qu ils sont passionnés par les animaux et leur univers. Je recommande ce magasin à 100 ! Si vous avez besoin de quelque chose qu'ils n'ont pas en stock, ils s'assurent de vous",
+                "aspect_exemple": "Le magasin est vraiment très beau et d une propreté impeccable",
+                "nuances": [
+                    "Les clients mentionnent une propreté impeccable et un accueil chaleureux."
+                ]
+            },
+            {
+                "sous_theme": "Commandes spéciales / sur mesure",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Excellent service très propre et toujours plein ils ont rentrer mes demande spécial pour mon chien!!!! Translated by Google Excellent service, very clean and always full; they accommodated my special requests for my dog!",
+                "aspect_exemple": "ils ont rentrer mes demande spécial pour mon chien",
+                "nuances": [
+                    "Les clients apprécient la prise en compte de demandes spéciales."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Honnêtement, ils sont de très bons conseils, disponibles et serviables. Bravo! Translated by Google Honestly, they give excellent advice, are available and helpful. Well done!",
+                "aspect_exemple": "disponibles et serviables",
+                "nuances": [
+                    "Les clients mentionnent des conseils disponibles et serviables."
+                ]
+            },
+            {
+                "sous_theme": "Qualité produit",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J adore cette animalerie. La qualité des produits est incroyable et les employés sont des personnes formidables, honnêtes et vraiment passionnées par les animaux. On voit qu ils veulent réellement le bien-être de nos compagnons. J ai même eu la chance d y faire un stage, et ça m a montré à quel poin",
+                "aspect_exemple": "La qualité des produits est incroyable",
+                "nuances": [
+                    "Les clients apprécient la qualité des produits."
+                ]
+            },
+            {
+                "sous_theme": "Rapport qualité-prix",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "WOW super magasin très accueillant et super propriétaires J'ai tout trouver a un bon prix Vous le recommande grandement. Merci beaucoup Translated by Google WOW! Great store, very welcoming and great owners. I found everything I needed at a good price. Highly recommend it. Thank you so much!",
+                "aspect_exemple": "J'ai tout trouver a un bon prix",
+                "nuances": [
+                    "Les clients apprécient des prix bas et un accueil chaleureux."
+                ]
+            },
+            {
+                "sous_theme": "Variété des accessoires",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Je suis impressionné par leur accueil chaleureux et leur sourire constant . Ma chienne a été bien gâtée. Les tarifs pour le toilettage sont avantageux. Le Magasin est spacieux, offrant une variété étendue de jouets et autres articles.Je recommande cet endroit . Translated by Google I was impressed b",
+                "aspect_exemple": "offrant une variété étendue de jouets et autres articles",
+                "nuances": [
+                    "Les clients apprécient les tarifs avantageux du toilettage."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Repentigny",
+        "rue": "173 Rue Notre-Dame, Local 6",
+        "ville": "Repentigny",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Repentigny",
+            "rue": "173 Rue Notre-Dame, Local 6",
+            "ville": "Repentigny",
+            "note_moyenne": 5.0,
+            "total_avis": 48,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 48,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 78.6,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons St-Jérôme, 1093 Boulevard Jean-Baptiste-Rolland Ouest, Saint-Jérôme": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 6,
+                "positif": 6,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Bon service attentionné Translated by Google Good attentive service",
+                "aspect_exemple": "Bon service attentionné",
+                "nuances": [
+                    "Les clients mentionnent un service attentionné."
+                ]
+            },
+            {
+                "sous_theme": "Accueil client",
+                "count": 5,
+                "positif": 5,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Super magasin Toujours attentionné et aimable Translated by Google Great store Always attentive and friendly",
+                "aspect_exemple": "Toujours attentionné et aimable",
+                "nuances": [
+                    "Les clients mentionnent un accueil attentionné et aimable."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Trouvé tout ce que je cherchais et même plus. Merci ! Translated by Google Found everything I was looking for and more. Thank you!",
+                "aspect_exemple": "Trouvé tout ce que je cherchais et même plus",
+                "nuances": [
+                    "Les clients apprécient la large disponibilité des produits."
+                ]
+            },
+            {
+                "sous_theme": "Qualité produit",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Produits de bonne qualité pour mon chien Translated by Google Good quality products for my dog",
+                "aspect_exemple": "Produits de bonne qualité pour mon chien",
+                "nuances": [
+                    "Les clients mentionnent des produits de bonne qualité."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J'y vais souvent. Toujours bien accueillie. Très bon service. Annick est de bon conseil. Translated by Google I go there often. Always a warm welcome. Very good service. Annick gives good advice.",
+                "aspect_exemple": "Annick est de bon conseil",
+                "nuances": [
+                    "Les clients apprécient un accueil chaleureux et des conseils avisés."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Lovely pet shop in St-Jerome! They carry high quality products and accessories. The staff were patient and knowledgeable. Bonus: I was greeted by their furry friends Luna and Scoop! The sweetest dogs in the area! Highly recommend!",
+                "aspect_exemple": "staff were patient and knowledgeable",
+                "nuances": [
+                    "Les clients mentionnent un personnel patient et compétent."
+                ]
+            },
+            {
+                "sous_theme": "Programme de fidélité",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Une belle boutique de produits pour animaux de compagnie à découvrir. Bons prix, bon programme de fidélisation et superbe sélection de produits. Translated by Google A lovely pet supply store worth discovering. Good prices, a great loyalty program, and a superb selection of products.",
+                "aspect_exemple": "bon programme de fidélisation",
+                "nuances": [
+                    "Les clients apprécient le programme de fidélité."
+                ]
+            },
+            {
+                "sous_theme": "Rapport qualité-prix",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Une belle boutique de produits pour animaux de compagnie à découvrir. Bons prix, bon programme de fidélisation et superbe sélection de produits. Translated by Google A lovely pet supply store worth discovering. Good prices, a great loyalty program, and a superb selection of products.",
+                "aspect_exemple": "Bons prix",
+                "nuances": [
+                    "Les clients apprécient les bons prix et la fidélisation."
+                ]
+            },
+            {
+                "sous_theme": "Service de toilettage",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Quelle belle accueil .Merci Manon ,pour t avoir aussi bien occupé de Léon ,tu l as bien toiletter on se revoit ,je recommande cette endroit encore Merci Translated by Google What a lovely welcome! Thank you, Manon, for taking such good care of Léon; you groomed him so well. See you again! I highly r",
+                "aspect_exemple": "tu l as bien toiletter",
+                "nuances": [
+                    "Les clients apprécient l'accueil chaleureux et le toilettage soigné."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons St-Jérôme",
+        "rue": "1093 Boulevard Jean-Baptiste-Rolland Ouest",
+        "ville": "Saint-Jérôme",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons St-Jérôme",
+            "rue": "1093 Boulevard Jean-Baptiste-Rolland Ouest",
+            "ville": "Saint-Jérôme",
+            "note_moyenne": 5.0,
+            "total_avis": 13,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 13,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 76.9,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Westmount, 4498 Rue Sainte-Catherine O, Westmount": {
+        "À améliorer": [
+            {
+                "sous_theme": "Service de toilettage",
+                "count": 1,
+                "positif": 0,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "my dog was traumatized for a week after a hair cut at this place",
+                "aspect_exemple": "my dog was traumatized for a week after a hair cut at this place",
+                "nuances": [
+                    "Des clients rapportent un traumatisme chez leur chien après une coupe."
+                ]
+            }
+        ],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 7,
+                "positif": 6,
+                "negatif": 0,
+                "neutre": 1,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "best customer experience we have ever had",
+                "nuances": [
+                    "Les clients apprécient une expérience client exceptionnelle."
+                ]
+            },
+            {
+                "sous_theme": "Accueil client",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "Colleen s calm and welcoming demeanor creates such a positive atmosphere",
+                "nuances": [
+                    "Les clients mentionnent une expérience client exceptionnelle."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "impressive selection of premium and unique pet food brands",
+                "nuances": [
+                    "Les clients apprécient la disponibilité constante des produits."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "Sasha delivers a customer-focused experience that is second to none",
+                "nuances": [
+                    "Les clients mentionnent la meilleure expérience client en animalerie."
+                ]
+            },
+            {
+                "sous_theme": "Conseil animalier",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "Sabrina is extremely knowledgeable about pet products and animal nutrition",
+                "nuances": [
+                    "Les clients mentionnent la meilleure expérience client jamais vécue."
+                ]
+            },
+            {
+                "sous_theme": "Ambiance générale",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "store s culture, atmosphere, and genuine passion for animal well-being",
+                "nuances": [
+                    "Les clients mentionnent une expérience client exceptionnelle."
+                ]
+            },
+            {
+                "sous_theme": "Conseil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "This pet store is excellent. The staff are very knowledgeable and friendly. They have expertise and are not trying to get you buy stuff that you don t need. Highly recommend.",
+                "aspect_exemple": "not trying to get you buy stuff that you don t need",
+                "nuances": [
+                    "Les clients apprécient les conseils experts et bienveillants."
+                ]
+            },
+            {
+                "sous_theme": "Livraison",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Le service est toujours super! Ils ont toujours ma nourriture et litière en stock, et le service de livraison les vendredis rendent ça tellement plus pratique!! The service here is always superb! They always have my food and litter in stock, and the delivery service on Fridays makes the whole proces",
+                "aspect_exemple": "service de livraison les vendredis rendent ça tellement plus pratique",
+                "nuances": [
+                    "Les clients apprécient la livraison le vendredi."
+                ]
+            },
+            {
+                "sous_theme": "Politique de retour / échange",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "I have a 15 year old cats that stopped eating. She mainly ate kibble her entire life. I tried lots of different foods to no avail. I went to pitou minou and they suggested a canadian made frozen raw chicken. I was hesitant to buy it, in case Shaniqua didn't like it, and they told me that they would ",
+                "aspect_exemple": "they told me that they would take it back, if that was the case",
+                "nuances": [
+                    "Les clients apprécient une politique de retour flexible."
+                ]
+            },
+            {
+                "sous_theme": "Propreté du magasin",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Wonderful place to get food. Sasha is accomodating and service is spectaculaire. Clean and convenient. Until next time",
+                "aspect_exemple": "Clean and convenient",
+                "nuances": [
+                    "Les clients apprécient la propreté du magasin."
+                ]
+            },
+            {
+                "sous_theme": "Qualité produit",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "quality of the products they choose to carry clearly shows that they genuinely care",
+                "nuances": [
+                    "Les clients mentionnent une expérience client exceptionnelle."
+                ]
+            },
+            {
+                "sous_theme": "Services additionnels",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Expensive but always very friendly. Pup approves of free bandana :D",
+                "aspect_exemple": "Pup approves of free bandana",
+                "nuances": [
+                    "Les clients apprécient le bandana gratuit pour leur chien."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Westmount",
+        "rue": "4498 Rue Sainte-Catherine O",
+        "ville": "Westmount",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Westmount",
+            "rue": "4498 Rue Sainte-Catherine O",
+            "ville": "Westmount",
+            "note_moyenne": 4.64,
+            "total_avis": 11,
+            "pct_positifs": 90.9,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 9.1,
+            "nb_positifs": 10,
+            "nb_neutres": 0,
+            "nb_negatifs": 1,
+            "intensite_emotionnelle_moy": 82.9,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": "anger"
+        }
+    },
+    "Pitou Minou et Compagnons Chelsea, 9 chemin Cross Loop, Chelsea": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 7,
+                "positif": 7,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Excellent store ! Very warm and welcoming ! Alex and Marise treat my dogs so well. They sit on the floor play with them, hug them ! My dogs get so excited when we walk into the store. The best I have experienced.",
+                "aspect_exemple": "Very warm and welcoming !",
+                "nuances": [
+                    "Les clients apprécient un accueil chaleureux et attentionné."
+                ]
+            },
+            {
+                "sous_theme": "Qualité du service",
+                "count": 4,
+                "positif": 4,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Service impeccable staff avec très bonne connaissance de leur produit Translated by Google Impeccable service, staff with excellent product knowledge",
+                "aspect_exemple": "Service impeccable staff avec très bonne connaissance de leur produit",
+                "nuances": [
+                    "Les clients mentionnent un personnel compétent et un service impeccable."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité",
+                "count": 3,
+                "positif": 3,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Alex is always so helpful with all of my questions. He has educated me on many aspects of feeding my animals the best possible diet. I m so grateful to him and to the store.",
+                "aspect_exemple": "Alex is always so helpful with all of my questions",
+                "nuances": [
+                    "Les clients apprécient la disponibilité et l'aide d'Alex."
+                ]
+            },
+            {
+                "sous_theme": "Ambiance générale",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Excellent store ! Very warm and welcoming ! Alex and Marise treat my dogs so well. They sit on the floor play with them, hug them ! My dogs get so excited when we walk into the store. The best I have experienced.",
+                "aspect_exemple": "My dogs get so excited when we walk into the store",
+                "nuances": [
+                    "Les clients apprécient l'accueil chaleureux et attentionné."
+                ]
+            },
+            {
+                "sous_theme": "Conseil animalier",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Alex is always so helpful with all of my questions. He has educated me on many aspects of feeding my animals the best possible diet. I m so grateful to him and to the store.",
+                "aspect_exemple": "He has educated me on many aspects of feeding my animals the best possible diet",
+                "nuances": [
+                    "Les clients apprécient les conseils éclairés sur l'alimentation animale."
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Service impeccable staff avec très bonne connaissance de leur produit Translated by Google Impeccable service, staff with excellent product knowledge",
+                "aspect_exemple": "staff avec très bonne connaissance de leur produit",
+                "nuances": [
+                    "Les clients mentionnent un personnel compétent et un service impeccable."
+                ]
+            },
+            {
+                "sous_theme": "Agencement / ambiance du magasin",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Very friendly people who love animals. Always a great service. And it is a pleasure shopping in such a beautiful store.",
+                "aspect_exemple": "it is a pleasure shopping in such a beautiful store",
+                "nuances": [
+                    "Les clients apprécient un magasin agréable et bien présenté."
+                ]
+            },
+            {
+                "sous_theme": "Communication claire",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Super magasin ! Accueil chaleureux, service attentionné et propriétaires en or. On prend vraiment le temps de répondre aux besoins, et leur infolettre est superbe. Je recommande sans hésiter Translated by Google Fantastic store! Warm welcome, attentive service, and wonderful owners. They really take",
+                "aspect_exemple": "leur infolettre est superbe",
+                "nuances": [
+                    "Les clients mentionnent un accueil chaleureux et un service attentionné."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "It's always a pleasure shopping for my pet supplies at this store. My largest purchases are the raw dog foods. The owner is extremely knowledgeable and helpful. The staff are always in a good mood, and it makes it a fun place to stop and shop.",
+                "aspect_exemple": "My largest purchases are the raw dog foods",
+                "nuances": [
+                    "Les clients apprécient la disponibilité des produits."
+                ]
+            },
+            {
+                "sous_theme": "Qualité produit",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Everyone from the owner to the staff are wonderful very helpful.. Great quality of products for my fur babies.",
+                "aspect_exemple": "Great quality of products for my fur babies",
+                "nuances": [
+                    "Les clients apprécient la qualité des produits pour animaux."
+                ]
+            },
+            {
+                "sous_theme": "Services additionnels",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "A chaque visite, je suis toujours accueillie d'un bonjour et d'un sourire, peu importe que se soit le patron ou les employés On m'offre conseils et service a l'auto pour ma litiere ou mes sacs de croquettes. De plus, j'aime voir leurs chats. Translated by Google Every time I visit, I'm always greete",
+                "aspect_exemple": "On m'offre conseils et service a l'auto pour ma litiere ou mes sacs de croquettes",
+                "nuances": [
+                    "Les clients apprécient un accueil chaleureux et des conseils."
+                ]
+            },
+            {
+                "sous_theme": "Échantillons gratuits",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Everyone is so welcoming and kind with all my questions and they have so many products to try, i definitely recommend visiting this store on your next petstore run.",
+                "aspect_exemple": "they have so many products to try",
+                "nuances": [
+                    "Les clients apprécient la possibilité de tester de nombreux produits."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou et Compagnons Chelsea",
+        "rue": "9 chemin Cross Loop",
+        "ville": "Chelsea",
+        "sentiment_global": {
+            "nom": "Pitou Minou et Compagnons Chelsea",
+            "rue": "9 chemin Cross Loop",
+            "ville": "Chelsea",
+            "note_moyenne": 5.0,
+            "total_avis": 10,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 10,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 83.3,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    }
+}

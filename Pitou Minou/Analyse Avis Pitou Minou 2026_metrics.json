@@ -1,0 +1,99 @@
+{
+    "run_info": {
+        "timestamp": "2026-07-04T16:05:31",
+        "secteur": "animalerie",
+        "nb_avis_fichier": 171,
+        "nb_avis_analyses": 171,
+        "gpu_disponible": true,
+        "device_utilise": "cuda",
+        "force_cpu_actif": false,
+        "workers_deepseek": 8,
+        "bertopic_skip": false
+    },
+    "kpi_precision": {
+        "score_global_pct": 98.2,
+        "description": "% d'avis analysés sans fallback LLM (100 = parfait)",
+        "taux_succes_llm_pct": 98.2,
+        "taux_fallback_pct": 1.8,
+        "couverture_avis_pct": 100.0,
+        "aspects_par_avis": 2.22,
+        "sous_themes_detectes": 25,
+        "distribution_sentiment": {
+            "positif": 0.929,
+            "negatif": 0.061,
+            "neutre": 0.011
+        }
+    },
+    "temps_traitement": {
+        "_unite_par_defaut": "secondes (_s) ou minutes (_min) selon le suffixe",
+        "total_s": 241.8,
+        "total_min": 4.03,
+        "m1_bertopic_s": 11.0,
+        "m1_bertopic_min": 0.18,
+        "m2_mapping_s": 4.4,
+        "m3m4_absa_s": 47.8,
+        "m3m4_absa_min": 0.8,
+        "m5_resume_s": 13.6,
+        "export_s": 164.1,
+        "tps_total_par_avis_s": 1.41,
+        "tps_absa_par_avis_s": 0.28,
+        "tps_moyen_par_batch_s": 5.31,
+        "nb_appels_deepseek": 9,
+        "batch_size_utilise": 20,
+        "workers_deepseek": 8
+    },
+    "comparatif_gpu_cpu": {
+        "device_utilise": "GPU (CUDA)",
+        "force_cpu_actif": false,
+        "note": "Temps GPU réels mesurés. Temps CPU estimés (×4 sur embeddings BERTopic).",
+        "workers_deepseek": 8,
+        "gpu_reel": {
+            "m1_bertopic_s": 11.0,
+            "m1_bertopic_min": 0.18,
+            "m3m4_absa_s": 47.8,
+            "m5_resume_s": 13.6,
+            "total_s": 241.8,
+            "total_min": 4.03,
+            "tps_par_avis_s": 1.41
+        },
+        "cpu_estime": {
+            "m1_bertopic_s": 34.1,
+            "m1_bertopic_min": 0.57,
+            "m3m4_absa_s": 47.8,
+            "m5_resume_s": 13.6,
+            "total_s": 264.9,
+            "total_min": 4.42,
+            "tps_par_avis_s": 1.55,
+            "facteur_ralentissement_m1": "×4 (embeddings uniquement)"
+        },
+        "deepseek_api_note": "DeepSeek est une API réseau → même durée CPU et GPU (m3m4+m5 inchangés)."
+    },
+    "volumetrie": {
+        "complexite": "linéaire (DeepSeek O(n) dominant) + O(n·log n) BERTopic mineur",
+        "est_lineaire": true,
+        "base_mesure": "171 avis en 241.8s (4.0 min)",
+        "projections_cpu": {
+            "100_avis": {
+                "total_s": 228.0,
+                "total_min": 3.8
+            },
+            "250_avis": {
+                "total_s": 306.0,
+                "total_min": 5.1
+            },
+            "500_avis": {
+                "total_s": 442.0,
+                "total_min": 7.4
+            },
+            "1000_avis": {
+                "total_s": 730.0,
+                "total_min": 12.2
+            },
+            "2000_avis": {
+                "total_s": 1331.0,
+                "total_min": 22.2
+            }
+        },
+        "note": "Projections CPU. DeepSeek (m3m4+m5) = linéaire. BERTopic (m1) = sous-linéaire <500 avis, ignoré au-delà du seuil."
+    }
+}

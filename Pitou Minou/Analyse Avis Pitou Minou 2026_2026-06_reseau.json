@@ -1,0 +1,535 @@
+{
+    "À améliorer": {},
+    "À surveiller": {},
+    "Points forts": {
+        "Qualité du service": {
+            "count_total": 10,
+            "positif": 8,
+            "negatif": 2,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Repentigny",
+                        "rue": "173 Rue Notre-Dame, Local 6",
+                        "ville": "Repentigny"
+                    },
+                    "count": 4,
+                    "positif": 4,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Service amical et impeccable Translated by Google Friendly and impeccable service"
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Hull",
+                        "rue": "1160 Boulevard Saint-Joseph",
+                        "ville": "Gatineau"
+                    },
+                    "count": 2,
+                    "positif": 1,
+                    "negatif": 1,
+                    "neutre": 0,
+                    "exemple": ""
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Aylmer",
+                        "rue": "375 Chemin d'Aylmer A",
+                        "ville": "Gatineau"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Excellent service"
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Outaouais",
+                        "rue": "425 Boulevard La Verendrye Est",
+                        "ville": "Gatineau"
+                    },
+                    "count": 1,
+                    "positif": 0,
+                    "negatif": 1,
+                    "neutre": 0,
+                    "exemple": "If you want to remove negative reviews from your Google Business, contact me via my profile; my contact details are listed there. After work you can pay.."
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Queen Mary",
+                        "rue": "5326 Chemin Queen Mary",
+                        "ville": "Montréal"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Absolutely amazing service! My dog always comes home looking spotless, happy, and well cared for. The staff are friendly, professional, and truly passionate about animals. Their attention to detail and gentle approach make all the difference. It s such a great feeling knowing my dog is in caring and"
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Westmount",
+                        "rue": "4498 Rue Sainte-Catherine O",
+                        "ville": "Westmount"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not"
+                }
+            ],
+            "nuances": [
+                "Service impeccable staff avec très bonne connaissance de leur produit",
+                "Excellent service offert par une équipe de véritables experts.",
+                "best customer experience we have ever had"
+            ]
+        },
+        "Accueil client": {
+            "count_total": 6,
+            "positif": 6,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Buckingham",
+                        "rue": "121 ave Lépine",
+                        "ville": "Gatineau"
+                    },
+                    "count": 2,
+                    "positif": 2,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Belle endroit, les employées sont super acceuillants et gentil. Merci Translated by Google Beautiful place, the staff are super welcoming and kind. Thank you"
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Repentigny",
+                        "rue": "173 Rue Notre-Dame, Local 6",
+                        "ville": "Repentigny"
+                    },
+                    "count": 2,
+                    "positif": 2,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Wow les proprios sont adorables !! Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe humide et est ressorti chien distingué! Je recommande ce commerce x1000 Translated by Google Wow, the owners are lovely!! And Maude at the grooming salon is a gem! "
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Brossard",
+                        "rue": "8025 Boulevard Taschereau, Suite #E",
+                        "ville": "Brossard"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Love this place. They have everything you need for your pets from food to toys, great prices and the staff is super friendly"
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Westmount",
+                        "rue": "4498 Rue Sainte-Catherine O",
+                        "ville": "Westmount"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not"
+                }
+            ],
+            "nuances": [
+                "Colleen s calm and welcoming demeanor creates such a positive atmosphere",
+                "les employées sont super acceuillants et gentil",
+                "The staff are very friendly and helpfull."
+            ]
+        },
+        "Service de toilettage": {
+            "count_total": 6,
+            "positif": 6,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Repentigny",
+                        "rue": "173 Rue Notre-Dame, Local 6",
+                        "ville": "Repentigny"
+                    },
+                    "count": 5,
+                    "positif": 5,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Wow les proprios sont adorables !! Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe humide et est ressorti chien distingué! Je recommande ce commerce x1000 Translated by Google Wow, the owners are lovely!! And Maude at the grooming salon is a gem! "
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Queen Mary",
+                        "rue": "5326 Chemin Queen Mary",
+                        "ville": "Montréal"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Absolutely amazing service! My dog always comes home looking spotless, happy, and well cared for. The staff are friendly, professional, and truly passionate about animals. Their attention to detail and gentle approach make all the difference. It s such a great feeling knowing my dog is in caring and"
+                }
+            ],
+            "nuances": [
+                "Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe",
+                "je recommande fortement de faire toi l été votre animal de compagnie à cet endroit",
+                "My dog always comes home looking spotless, happy, and well cared for."
+            ]
+        },
+        "Professionnalisme": {
+            "count_total": 5,
+            "positif": 5,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Repentigny",
+                        "rue": "173 Rue Notre-Dame, Local 6",
+                        "ville": "Repentigny"
+                    },
+                    "count": 2,
+                    "positif": 2,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Une équipe de passionnés et dynamiques! Translated by Google A team of passionate and dynamic people!"
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Buckingham",
+                        "rue": "121 ave Lépine",
+                        "ville": "Gatineau"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "J adore ce magasin, grand, propre et les employés sont très accueillants, courtois et bien informé sur leurs produits. J ai adorée mon expérience je le recommande fortement. Translated by Google I love this store; it's large, clean, and the employees are very welcoming, courteous, and knowledgeable "
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Queen Mary",
+                        "rue": "5326 Chemin Queen Mary",
+                        "ville": "Montréal"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Absolutely amazing service! My dog always comes home looking spotless, happy, and well cared for. The staff are friendly, professional, and truly passionate about animals. Their attention to detail and gentle approach make all the difference. It s such a great feeling knowing my dog is in caring and"
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Westmount",
+                        "rue": "4498 Rue Sainte-Catherine O",
+                        "ville": "Westmount"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not"
+                }
+            ],
+            "nuances": [
+                "The staff are friendly, professional, and truly passionate about animals.",
+                "Sasha delivers a customer-focused experience that is second to none",
+                "Les gens sont formidables et très professionnel."
+            ]
+        },
+        "Disponibilité des produits": {
+            "count_total": 3,
+            "positif": 3,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Brossard",
+                        "rue": "8025 Boulevard Taschereau, Suite #E",
+                        "ville": "Brossard"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Love this place. They have everything you need for your pets from food to toys, great prices and the staff is super friendly"
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons St-Jérôme",
+                        "rue": "1093 Boulevard Jean-Baptiste-Rolland Ouest",
+                        "ville": "Saint-Jérôme"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Trouvé tout ce que je cherchais et même plus. Merci ! Translated by Google Found everything I was looking for and more. Thank you!"
+                },
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Westmount",
+                        "rue": "4498 Rue Sainte-Catherine O",
+                        "ville": "Westmount"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not"
+                }
+            ],
+            "nuances": [
+                "They have anything and everything you'd need for your fur babies",
+                "impressive selection of premium and unique pet food brands",
+                "Trouvé tout ce que je cherchais et même plus."
+            ]
+        },
+        "Agencement / ambiance du magasin": {
+            "count_total": 2,
+            "positif": 2,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Buckingham",
+                        "rue": "121 ave Lépine",
+                        "ville": "Gatineau"
+                    },
+                    "count": 2,
+                    "positif": 2,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Belle endroit, les employées sont super acceuillants et gentil. Merci Translated by Google Beautiful place, the staff are super welcoming and kind. Thank you"
+                }
+            ],
+            "nuances": [
+                "très grand magasin",
+                "Belle endroit"
+            ]
+        },
+        "Ambiance générale": {
+            "count_total": 1,
+            "positif": 1,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Westmount",
+                        "rue": "4498 Rue Sainte-Catherine O",
+                        "ville": "Westmount"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not"
+                }
+            ],
+            "nuances": [
+                "store s culture, atmosphere, and genuine passion for animal well-being"
+            ]
+        },
+        "Conseil animalier": {
+            "count_total": 1,
+            "positif": 1,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Westmount",
+                        "rue": "4498 Rue Sainte-Catherine O",
+                        "ville": "Westmount"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not"
+                }
+            ],
+            "nuances": [
+                "Sabrina is extremely knowledgeable about pet products and animal nutrition"
+            ]
+        },
+        "Propreté du magasin": {
+            "count_total": 1,
+            "positif": 1,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Buckingham",
+                        "rue": "121 ave Lépine",
+                        "ville": "Gatineau"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "J adore ce magasin, grand, propre et les employés sont très accueillants, courtois et bien informé sur leurs produits. J ai adorée mon expérience je le recommande fortement. Translated by Google I love this store; it's large, clean, and the employees are very welcoming, courteous, and knowledgeable "
+                }
+            ],
+            "nuances": [
+                "Très beau et grand magasin, propre et ordonné."
+            ]
+        },
+        "Qualité produit": {
+            "count_total": 1,
+            "positif": 1,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Westmount",
+                        "rue": "4498 Rue Sainte-Catherine O",
+                        "ville": "Westmount"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not"
+                }
+            ],
+            "nuances": [
+                "quality of the products they choose to carry clearly shows that they genuinely care"
+            ]
+        },
+        "Rapport qualité-prix": {
+            "count_total": 1,
+            "positif": 1,
+            "negatif": 0,
+            "neutre": 0,
+            "adresses": [
+                {
+                    "etablissement": {
+                        "nom": "Pitou Minou & Compagnons Brossard",
+                        "rue": "8025 Boulevard Taschereau, Suite #E",
+                        "ville": "Brossard"
+                    },
+                    "count": 1,
+                    "positif": 1,
+                    "negatif": 0,
+                    "neutre": 0,
+                    "exemple": "Love this place. They have everything you need for your pets from food to toys, great prices and the staff is super friendly"
+                }
+            ],
+            "nuances": [
+                "great prices"
+            ]
+        }
+    },
+    "sentiment_global": {
+        "note_moyenne": 4.86,
+        "total_avis": 19,
+        "pct_positifs": 100.0,
+        "pct_neutres": 0.0,
+        "pct_negatifs": 0.0,
+        "intensite_emotionnelle_moy": 83.4,
+        "emotion_dominante": "satisfaction",
+        "emotion_dominante_negatif": "disgust",
+        "nb_etablissements": 9
+    },
+    "etablissements_sans_avis": [
+        "Pitou Minou & Compagnons Ville Saint-Laurent, 2340 Wilfrid-Reid, Montreal"
+    ],
+    "nb_etablissements_sans_avis": 1,
+    "data_quality": {
+        "nb_avis_brut": 242,
+        "nb_avis_analyses": 171,
+        "nb_total_exclus": 71,
+        "pct_exclus": 29.3,
+        "nb_notes_manquantes": 0,
+        "niveau_alerte": "attention",
+        "alertes": [
+            "71 avis sans texte exclus"
+        ],
+        "message_synthetique": "171 avis analysés sur 242 dans le fichier source (71 exclus, soit 29.3%)."
+    },
+    "gain_potentiel": {
+        "qualite_du_service": 0.0
+    },
+    "classement_etablissements_par_gain": [
+        {
+            "adresse": "Pitou Minou & Compagnons Aylmer, 375 Chemin d'Aylmer A, Gatineau",
+            "nom": "Pitou Minou & Compagnons Aylmer",
+            "note_actuelle": 5.0,
+            "gain_total_potentiel": 0.0,
+            "score_urgence": 0.0
+        },
+        {
+            "adresse": "Pitou Minou & Compagnons Brossard, 8025 Boulevard Taschereau, Suite #E, Brossard",
+            "nom": "Pitou Minou & Compagnons Brossard",
+            "note_actuelle": 5.0,
+            "gain_total_potentiel": 0.0,
+            "score_urgence": 0.0
+        },
+        {
+            "adresse": "Pitou Minou & Compagnons Buckingham, 121 ave Lépine, Gatineau",
+            "nom": "Pitou Minou & Compagnons Buckingham",
+            "note_actuelle": 5.0,
+            "gain_total_potentiel": 0.0,
+            "score_urgence": 0.0
+        },
+        {
+            "adresse": "Pitou Minou & Compagnons Hull, 1160 Boulevard Saint-Joseph, Gatineau",
+            "nom": "Pitou Minou & Compagnons Hull",
+            "note_actuelle": 5.0,
+            "gain_total_potentiel": 0.0,
+            "score_urgence": 0.2
+        },
+        {
+            "adresse": "Pitou Minou & Compagnons Outaouais, 425 Boulevard La Verendrye Est, Gatineau",
+            "nom": "Pitou Minou & Compagnons Outaouais",
+            "note_actuelle": 5.0,
+            "gain_total_potentiel": 0.0,
+            "score_urgence": 0.2
+        },
+        {
+            "adresse": "Pitou Minou & Compagnons Queen Mary, 5326 Chemin Queen Mary, Montréal",
+            "nom": "Pitou Minou & Compagnons Queen Mary",
+            "note_actuelle": 5.0,
+            "gain_total_potentiel": 0.0,
+            "score_urgence": 0.0
+        },
+        {
+            "adresse": "Pitou Minou & Compagnons Repentigny, 173 Rue Notre-Dame, Local 6, Repentigny",
+            "nom": "Pitou Minou & Compagnons Repentigny",
+            "note_actuelle": 5.0,
+            "gain_total_potentiel": 0.0,
+            "score_urgence": 0.0
+        },
+        {
+            "adresse": "Pitou Minou & Compagnons St-Jérôme, 1093 Boulevard Jean-Baptiste-Rolland Ouest, Saint-Jérôme",
+            "nom": "Pitou Minou & Compagnons St-Jérôme",
+            "note_actuelle": 5.0,
+            "gain_total_potentiel": 0.0,
+            "score_urgence": 0.0
+        },
+        {
+            "adresse": "Pitou Minou & Compagnons Westmount, 4498 Rue Sainte-Catherine O, Westmount",
+            "nom": "Pitou Minou & Compagnons Westmount",
+            "note_actuelle": 5.0,
+            "gain_total_potentiel": 0.0,
+            "score_urgence": 0.0
+        }
+    ],
+    "periode": "2026-06",
+    "date_analyse": "2026-07-04"
+}

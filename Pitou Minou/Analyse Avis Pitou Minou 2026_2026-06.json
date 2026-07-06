@@ -1,0 +1,539 @@
+{
+    "Pitou Minou & Compagnons Aylmer, 375 Chemin d'Aylmer A, Gatineau": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Excellent service",
+                "aspect_exemple": "Excellent service",
+                "nuances": [
+                    "Excellent service offert par une équipe de véritables experts."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Aylmer",
+        "rue": "375 Chemin d'Aylmer A",
+        "ville": "Gatineau",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Aylmer",
+            "rue": "375 Chemin d'Aylmer A",
+            "ville": "Gatineau",
+            "note_moyenne": 5.0,
+            "total_avis": 1,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 1,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 80.0,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Brossard, 8025 Boulevard Taschereau, Suite #E, Brossard": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Love this place. They have everything you need for your pets from food to toys, great prices and the staff is super friendly",
+                "aspect_exemple": "the staff is super friendly",
+                "nuances": [
+                    "The staff are very friendly and helpfull."
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Love this place. They have everything you need for your pets from food to toys, great prices and the staff is super friendly",
+                "aspect_exemple": "They have everything you need for your pets from food to toys",
+                "nuances": [
+                    "They have anything and everything you'd need for your fur babies"
+                ]
+            },
+            {
+                "sous_theme": "Rapport qualité-prix",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Love this place. They have everything you need for your pets from food to toys, great prices and the staff is super friendly",
+                "aspect_exemple": "great prices",
+                "nuances": [
+                    "great prices"
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Brossard",
+        "rue": "8025 Boulevard Taschereau, Suite #E",
+        "ville": "Brossard",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Brossard",
+            "rue": "8025 Boulevard Taschereau, Suite #E",
+            "ville": "Brossard",
+            "note_moyenne": 3.6,
+            "total_avis": 1,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 1,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 75.0,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Buckingham, 121 ave Lépine, Gatineau": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Belle endroit, les employées sont super acceuillants et gentil. Merci Translated by Google Beautiful place, the staff are super welcoming and kind. Thank you",
+                "aspect_exemple": "les employées sont super acceuillants et gentil",
+                "nuances": [
+                    "les employées sont super acceuillants et gentil",
+                    "employés accueillants et courtois"
+                ]
+            },
+            {
+                "sous_theme": "Agencement / ambiance du magasin",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Belle endroit, les employées sont super acceuillants et gentil. Merci Translated by Google Beautiful place, the staff are super welcoming and kind. Thank you",
+                "aspect_exemple": "Belle endroit",
+                "nuances": [
+                    "très grand magasin",
+                    "Belle endroit"
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J adore ce magasin, grand, propre et les employés sont très accueillants, courtois et bien informé sur leurs produits. J ai adorée mon expérience je le recommande fortement. Translated by Google I love this store; it's large, clean, and the employees are very welcoming, courteous, and knowledgeable ",
+                "aspect_exemple": "bien informé sur leurs produits",
+                "nuances": [
+                    "bien informé sur leurs produits"
+                ]
+            },
+            {
+                "sous_theme": "Propreté du magasin",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "J adore ce magasin, grand, propre et les employés sont très accueillants, courtois et bien informé sur leurs produits. J ai adorée mon expérience je le recommande fortement. Translated by Google I love this store; it's large, clean, and the employees are very welcoming, courteous, and knowledgeable ",
+                "aspect_exemple": "propre",
+                "nuances": [
+                    "Très beau et grand magasin, propre et ordonné."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Buckingham",
+        "rue": "121 ave Lépine",
+        "ville": "Gatineau",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Buckingham",
+            "rue": "121 ave Lépine",
+            "ville": "Gatineau",
+            "note_moyenne": 4.43,
+            "total_avis": 2,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 2,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 71.7,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Hull, 1160 Boulevard Saint-Joseph, Gatineau": {
+        "À améliorer": [],
+        "À surveiller": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 2,
+                "positif": 1,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "super service",
+                "exemple_positif": "super service",
+                "exemple_negatif": "If you want to remove negative reviews from your Google Business, contact me via my profile; my contact details are listed there. After work you can pay..",
+                "aspect_exemple": "super service",
+                "aspect_exemple_positif": "super service",
+                "aspect_exemple_negatif": "If you want to remove negative reviews from your Google Business, contact me via my profile; my contact details are listed there. After work you can pay..",
+                "nuances": [
+                    "Apprécié : magnifique personnel · Reproché : want remove negative"
+                ]
+            }
+        ],
+        "Points forts": [],
+        "nom": "Pitou Minou & Compagnons Hull",
+        "rue": "1160 Boulevard Saint-Joseph",
+        "ville": "Gatineau",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Hull",
+            "rue": "1160 Boulevard Saint-Joseph",
+            "ville": "Gatineau",
+            "note_moyenne": 5.0,
+            "total_avis": 2,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 2,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 85.0,
+            "emotion_dominante": "disgust",
+            "emotion_dominante_negatif": "disgust"
+        }
+    },
+    "Pitou Minou & Compagnons Outaouais, 425 Boulevard La Verendrye Est, Gatineau": {
+        "À améliorer": [
+            {
+                "sous_theme": "Qualité du service",
+                "count": 1,
+                "positif": 0,
+                "negatif": 1,
+                "neutre": 0,
+                "exemple": "If you want to remove negative reviews from your Google Business, contact me via my profile; my contact details are listed there. After work you can pay..",
+                "aspect_exemple": "If you want to remove negative reviews from your Google Business, contact me via my profile; my cont",
+                "nuances": [
+                    "If you want to remove negative reviews from your Google Business, contact me via my profile; my cont"
+                ]
+            }
+        ],
+        "À surveiller": [],
+        "Points forts": [],
+        "nom": "Pitou Minou & Compagnons Outaouais",
+        "rue": "425 Boulevard La Verendrye Est",
+        "ville": "Gatineau",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Outaouais",
+            "rue": "425 Boulevard La Verendrye Est",
+            "ville": "Gatineau",
+            "note_moyenne": 5.0,
+            "total_avis": 1,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 1,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 90.0,
+            "emotion_dominante": "disgust",
+            "emotion_dominante_negatif": "disgust"
+        }
+    },
+    "Pitou Minou & Compagnons Queen Mary, 5326 Chemin Queen Mary, Montréal": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Absolutely amazing service! My dog always comes home looking spotless, happy, and well cared for. The staff are friendly, professional, and truly passionate about animals. Their attention to detail and gentle approach make all the difference. It s such a great feeling knowing my dog is in caring and",
+                "aspect_exemple": "The staff are friendly, professional, and truly passionate about animals",
+                "nuances": [
+                    "The staff are friendly, professional, and truly passionate about animals."
+                ]
+            },
+            {
+                "sous_theme": "Qualité du service",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Absolutely amazing service! My dog always comes home looking spotless, happy, and well cared for. The staff are friendly, professional, and truly passionate about animals. Their attention to detail and gentle approach make all the difference. It s such a great feeling knowing my dog is in caring and",
+                "aspect_exemple": "Absolutely amazing service!",
+                "nuances": [
+                    "Absolutely amazing service!"
+                ]
+            },
+            {
+                "sous_theme": "Service de toilettage",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Absolutely amazing service! My dog always comes home looking spotless, happy, and well cared for. The staff are friendly, professional, and truly passionate about animals. Their attention to detail and gentle approach make all the difference. It s such a great feeling knowing my dog is in caring and",
+                "aspect_exemple": "My dog always comes home looking spotless, happy, and well cared for",
+                "nuances": [
+                    "My dog always comes home looking spotless, happy, and well cared for."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Queen Mary",
+        "rue": "5326 Chemin Queen Mary",
+        "ville": "Montréal",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Queen Mary",
+            "rue": "5326 Chemin Queen Mary",
+            "ville": "Montréal",
+            "note_moyenne": 5.0,
+            "total_avis": 1,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 1,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 90.0,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Repentigny, 173 Rue Notre-Dame, Local 6, Repentigny": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Service de toilettage",
+                "count": 5,
+                "positif": 5,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Wow les proprios sont adorables !! Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe humide et est ressorti chien distingué! Je recommande ce commerce x1000 Translated by Google Wow, the owners are lovely!! And Maude at the grooming salon is a gem! ",
+                "aspect_exemple": "Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe",
+                "nuances": [
+                    "Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe",
+                    "je recommande fortement de faire toi l été votre animal de compagnie à cet endroit",
+                    "Le toilettage, avec Maude, bravo et excellence assurée!"
+                ]
+            },
+            {
+                "sous_theme": "Qualité du service",
+                "count": 4,
+                "positif": 4,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Service amical et impeccable Translated by Google Friendly and impeccable service",
+                "aspect_exemple": "Service amical et impeccable",
+                "nuances": [
+                    "Service impeccable staff avec très bonne connaissance de leur produit",
+                    "Excellent service offert par une équipe de véritables experts.",
+                    "Magnifique service par tout le personnel."
+                ]
+            },
+            {
+                "sous_theme": "Accueil client",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Wow les proprios sont adorables !! Et Maude au toilettage une perle! Elle a transformé mon Gilbert! Il est entré comme une vielle moppe humide et est ressorti chien distingué! Je recommande ce commerce x1000 Translated by Google Wow, the owners are lovely!! And Maude at the grooming salon is a gem! ",
+                "aspect_exemple": "Wow les proprios sont adorables !!",
+                "nuances": [
+                    "Wow les proprios sont adorables !!",
+                    "L accueil, les gens, sublime!"
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 2,
+                "positif": 2,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Une équipe de passionnés et dynamiques! Translated by Google A team of passionate and dynamic people!",
+                "aspect_exemple": "Une équipe de passionnés et dynamiques!",
+                "nuances": [
+                    "Les gens sont formidables et très professionnel.",
+                    "Une équipe de passionnés et dynamiques!"
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Repentigny",
+        "rue": "173 Rue Notre-Dame, Local 6",
+        "ville": "Repentigny",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Repentigny",
+            "rue": "173 Rue Notre-Dame, Local 6",
+            "ville": "Repentigny",
+            "note_moyenne": 5.0,
+            "total_avis": 9,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 9,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 85.4,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons St-Jérôme, 1093 Boulevard Jean-Baptiste-Rolland Ouest, Saint-Jérôme": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "Trouvé tout ce que je cherchais et même plus. Merci ! Translated by Google Found everything I was looking for and more. Thank you!",
+                "aspect_exemple": "Trouvé tout ce que je cherchais et même plus",
+                "nuances": [
+                    "Trouvé tout ce que je cherchais et même plus."
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons St-Jérôme",
+        "rue": "1093 Boulevard Jean-Baptiste-Rolland Ouest",
+        "ville": "Saint-Jérôme",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons St-Jérôme",
+            "rue": "1093 Boulevard Jean-Baptiste-Rolland Ouest",
+            "ville": "Saint-Jérôme",
+            "note_moyenne": 5.0,
+            "total_avis": 1,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 1,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 80.0,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    },
+    "Pitou Minou & Compagnons Westmount, 4498 Rue Sainte-Catherine O, Westmount": {
+        "À améliorer": [],
+        "À surveiller": [],
+        "Points forts": [
+            {
+                "sous_theme": "Accueil client",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "Colleen s calm and welcoming demeanor creates such a positive atmosphere",
+                "nuances": [
+                    "Colleen s calm and welcoming demeanor creates such a positive atmosphere"
+                ]
+            },
+            {
+                "sous_theme": "Ambiance générale",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "store s culture, atmosphere, and genuine passion for animal well-being",
+                "nuances": [
+                    "store s culture, atmosphere, and genuine passion for animal well-being"
+                ]
+            },
+            {
+                "sous_theme": "Conseil animalier",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "Sabrina is extremely knowledgeable about pet products and animal nutrition",
+                "nuances": [
+                    "Sabrina is extremely knowledgeable about pet products and animal nutrition"
+                ]
+            },
+            {
+                "sous_theme": "Disponibilité des produits",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "impressive selection of premium and unique pet food brands",
+                "nuances": [
+                    "impressive selection of premium and unique pet food brands"
+                ]
+            },
+            {
+                "sous_theme": "Professionnalisme",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "Sasha delivers a customer-focused experience that is second to none",
+                "nuances": [
+                    "Sasha delivers a customer-focused experience that is second to none"
+                ]
+            },
+            {
+                "sous_theme": "Qualité du service",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "best customer experience we have ever had",
+                "nuances": [
+                    "best customer experience we have ever had"
+                ]
+            },
+            {
+                "sous_theme": "Qualité produit",
+                "count": 1,
+                "positif": 1,
+                "negatif": 0,
+                "neutre": 0,
+                "exemple": "We have visited many pet stores, from Toronto to Montreal, and this shop has provided the best customer experience we have ever had. A few years ago, I was searching for Farmina N D dog food, and Google recommended several pet stores. We visited all of them, but this store immediately stood out. Not",
+                "aspect_exemple": "quality of the products they choose to carry clearly shows that they genuinely care",
+                "nuances": [
+                    "quality of the products they choose to carry clearly shows that they genuinely care"
+                ]
+            }
+        ],
+        "nom": "Pitou Minou & Compagnons Westmount",
+        "rue": "4498 Rue Sainte-Catherine O",
+        "ville": "Westmount",
+        "sentiment_global": {
+            "nom": "Pitou Minou & Compagnons Westmount",
+            "rue": "4498 Rue Sainte-Catherine O",
+            "ville": "Westmount",
+            "note_moyenne": 4.64,
+            "total_avis": 1,
+            "pct_positifs": 100.0,
+            "pct_neutres": 0.0,
+            "pct_negatifs": 0.0,
+            "nb_positifs": 1,
+            "nb_neutres": 0,
+            "nb_negatifs": 0,
+            "intensite_emotionnelle_moy": 90.0,
+            "emotion_dominante": "satisfaction",
+            "emotion_dominante_negatif": null
+        }
+    }
+}

@@ -1,0 +1,220 @@
+{
+    "reseau": {
+        "resume": "Les problèmes de qualité de service concernent 8 établissements sur 17, et les politiques de retour/échange sont critiquées dans 2 établissements. L'accueil client est un point faible dans 2 établissements, et un incident de sécurité animale a été signalé à Buckingham. \nMalgré cela, la note moyenne du réseau est de 4.8/5 avec 93% d'avis positifs, grâce à un personnel compétent, un accueil chaleureux et une large sélection de produits dans la majorité des magasins.",
+        "points_cles": [
+            "La qualité du service est le problème le plus fréquent, touchant près de la moitié des établissements.",
+            "Les politiques de retour et d'échange manquent de clarté et d'uniformité, notamment à Châteauguay et Brossard.",
+            "L'incident de sécurité à Buckingham (chat du magasin attaquant des clients) est un risque réputationnel grave."
+        ],
+        "tendance": "positive",
+        "recommandation": "• Uniformiser et afficher clairement la politique de retour/échange dans tous les magasins, en priorité à Châteauguay et Brossard.\n• Mettre en place une procédure de sécurité pour les animaux présents en magasin, suite à l'incident à Buckingham.\n• Former l'ensemble du personnel à l'accueil client et au professionnalisme, en ciblant particulièrement les établissements de Brossard et Châteauguay.",
+        "note_moyenne": 4.85,
+        "nb_etablissements": 17
+    },
+    "etablissements": {
+        "Pitou Minou & Compagnons - Beloeil, 650 Serge Pepin (117), Beloeil": {
+            "resume": "Aucun problème récurrent n'est signalé par les clients. Les avis mettent en avant un accueil et un service de première classe, des conseils de qualité, et une large sélection de produits. Le personnel est décrit comme amical et serviable, prêt à commander des articles manquants.",
+            "points_cles": [
+                "Des clients mentionnent un accueil et un service de première classe.",
+                "Plusieurs avis signalent un personnel amical, serviable et prêt à commander des produits manquants.",
+                "Des clients soulignent une vaste sélection de produits et des promotions en magasin."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 3
+        },
+        "Pitou Minou & Compagnons Chambly, 3700 Bd Fréchette suite 101, Chambly": {
+            "resume": "Aucun problème majeur n'est signalé par les clients. Les avis mentionnent un bon accueil, des conseils de qualité et un large choix de produits. L'ensemble des retours est très positif.",
+            "points_cles": [
+                "Des clients mentionnent un accueil chaleureux et un service de qualité.",
+                "Plusieurs avis signalent des conseils pertinents et une bonne connaissance des produits.",
+                "Des clients soulignent un large choix de nourriture et recommandent l'établissement."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 4
+        },
+        "Pitou Minou & Compagnons Cantley, 468 Montée de la Source, Cantley": {
+            "resume": "Aucun problème récurrent n'est identifié dans les 17 avis. Les clients soulignent unanimement un service exceptionnel, des employés compétents et souriants, ainsi qu'un magasin propre et bien organisé. La satisfaction est très élevée, avec des mentions fréquentes de conseils personnalisés et d'accueil chaleureux.",
+            "points_cles": [
+                "Des clients mentionnent un service impeccable et des employés compétents, souriants et professionnels.",
+                "Plusieurs avis signalent un magasin propre, bien rangé et offrant une grande variété de produits pour tous les budgets.",
+                "Des clients soulignent une expérience positive avec des conseils personnalisés et une ambiance agréable."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 17
+        },
+        "Pitou Minou & Compagnons Candiac, 3 Bd de Sardaigne, Candiac": {
+            "resume": "Aucun problème récurrent n'est signalé dans les 6 avis analysés. Les clients mentionnent une expérience positive, un service excellent, et des employés compétents comme Emily. Le magasin est décrit comme propre et bien organisé.",
+            "points_cles": [
+                "Des clients mentionnent un service excellent et une expérience client positive.",
+                "Plusieurs avis signalent la compétence et la gentillesse d'Emily, notamment pour les conseils sur les jouets pour chiens.",
+                "Des clients mentionnent la propreté et l'organisation du magasin, ainsi que la présence appréciée de Luigi, la mascotte."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 6
+        },
+        "Pitou Minou & Compagnons Buckingham, 121 ave Lépine, Gatineau": {
+            "resume": "Des clients signalent un incident grave où leur conjointe et leur chatte ont été attaqués par le chat du magasin, nécessitant des soins médicaux. Plusieurs avis mentionnent un personnel accueillant, un magasin propre et un bon inventaire. La tendance est mitigée entre des expériences positives et un problème de sécurité récurrent.",
+            "points_cles": [
+                "Des clients mentionnent un personnel accueillant, courtois et bien informé, ainsi qu'un magasin propre et spacieux.",
+                "Plusieurs avis signalent un bon inventaire et un large choix de produits pour animaux.",
+                "Des clients signalent un incident de morsure par le chat du magasin, ayant nécessité des soins médicaux pour la cliente."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une procédure de gestion des animaux présents dans le magasin pour prévenir les risques de morsure et assurer la sécurité des clients et de leurs animaux.",
+            "note_moyenne": 4.33,
+            "nb_avis_analyses": 6
+        },
+        "Pitou Minou & Compagnons Aylmer, 375 Chemin d'Aylmer A, Gatineau": {
+            "resume": "Deux avis sur trois sont du spam publicitaire pour un service de suppression d'avis, ce qui fausse l'évaluation de l'établissement. Un seul avis authentique est positif, mentionnant une bonne sélection de produits et un personnel serviable. Aucun problème récurrent de qualité de service n'est signalé par des clients réels.",
+            "points_cles": [
+                "Des clients mentionnent la présence de spams publicitaires pour un service de suppression d'avis, ce qui ne reflète pas l'expérience réelle.",
+                "Plusieurs avis signalent que l'échantillon est trop petit (3 avis) pour identifier des tendances fiables.",
+                "Un seul avis authentique mentionne une sélection satisfaisante de produits et un personnel aidant."
+            ],
+            "tendance": "positive",
+            "recommandation": "Signaler les avis frauduleux à Google et mettre en place une demande systématique d'avis clients après chaque visite pour obtenir un échantillon représentatif.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 3
+        },
+        "Pitou Minou & Compagnons Brossard, 8025 Boulevard Taschereau, Suite #E, Brossard": {
+            "resume": "Plusieurs avis signalent un accueil froid et un service perçu comme peu professionnel, notamment de la part d'un caissier. Des clients décrivent également un problème de non-respect de la politique d'échange promise sur la nourriture pour chien. En parallèle, d'autres clients louent la compétence et la gentillesse de certaines conseillères ainsi que la variété des produits.",
+            "points_cles": [
+                "Des clients mentionnent un accueil et un service jugés désagréables, avec l'impression de déranger les employés.",
+                "Plusieurs avis signalent un non-respect de la politique d'échange de nourriture pour chien, entraînant une insatisfaction.",
+                "Des clients mentionnent la qualité des conseils et la gentillesse de certaines employées (Jeanna et Mikaela)."
+            ],
+            "tendance": "mitigée",
+            "recommandation": "Former l'ensemble du personnel à l'accueil client et à la gestion des retours/échanges, en veillant à l'application systématique des politiques annoncées.",
+            "note_moyenne": 3.6,
+            "nb_avis_analyses": 5
+        },
+        "Pitou Minou & Compagnons Châteauguay, 72 Boulevard Saint-Jean-Baptiste, Châteauguay": {
+            "resume": "Plusieurs clients signalent un service client incohérent, avec des expériences positives pour certains employés (Audrey) et des refus d'échange perçus comme injustes. La politique de retour, non affichée en magasin, est critiquée pour son manque de transparence et son application jugée arbitraire. Les avis positifs soulignent la passion et les conseils du personnel, ainsi qu'une large sélection de produits.",
+            "points_cles": [
+                "Des clients mentionnent une politique de retour non affichée en magasin et non divulguée lors de l'achat, ce qui a causé des refus d'échange perçus comme injustes.",
+                "Plusieurs avis signalent un service client inégal, avec des éloges pour Audrey mais des expériences négatives avec une autre employée concernant les retours.",
+                "Des clients signalent une perte de points de fidélité lors d'un retour, ce qui a été mal expliqué et a suscité de la frustration."
+            ],
+            "tendance": "positive",
+            "recommandation": "Afficher clairement la politique de retour en caisse et former l'ensemble du personnel à l'appliquer de manière cohérente et transparente.",
+            "note_moyenne": 4.18,
+            "nb_avis_analyses": 11
+        },
+        "Pitou Minou & Compagnons Hudson, 3232 Route Harwood, Vaudreuil-Dorion": {
+            "resume": "Aucun problème récurrent n'est signalé dans les avis. Les clients mettent en avant la qualité du service, la sélection de produits et les conseils avisés du personnel, notamment du gérant. L'établissement bénéficie d'une réputation très positive.",
+            "points_cles": [
+                "Des clients mentionnent la gentillesse et les connaissances du personnel, avec des remerciements spécifiques à Coleman et au gérant.",
+                "Plusieurs avis signalent une large sélection de produits et un bon rapport qualité-prix.",
+                "Des clients recommandent fortement l'établissement, soulignant un service client exceptionnel."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 6
+        },
+        "Pitou Minou & Compagnons Le Plateau, 4528 Boul. St-Laurent, Montreal": {
+            "resume": "Un avis frauduleux propose de supprimer des critiques négatives contre paiement. Les autres avis sont positifs, soulignant un service impeccable, des prix raisonnables, une variété de produits et un personnel aimable. Aucun problème récurrent lié à la qualité du service n'est signalé par les clients.",
+            "points_cles": [
+                "Des clients mentionnent un service impeccable et des prix raisonnables.",
+                "Plusieurs avis signalent une variété de produits et un excellent service client.",
+                "Un avis frauduleux propose de supprimer des critiques négatives contre paiement."
+            ],
+            "tendance": "positive",
+            "recommandation": "Signaler l'avis frauduleux à Google et mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 4
+        },
+        "Pitou Minou & Compagnons Repentigny, 173 Rue Notre-Dame, Local 6, Repentigny": {
+            "resume": "Aucun problème récurrent n'est signalé dans les avis. Les clients mentionnent un service amical, un toilettage de qualité par Maude, et une équipe passionnée. L'ensemble des retours est très positif.",
+            "points_cles": [
+                "Des clients mentionnent un accueil chaleureux et un service impeccable.",
+                "Plusieurs avis signalent la qualité exceptionnelle du toilettage par Maude.",
+                "Des clients soulignent l'absence de vente sous pression et des conseils professionnels."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 20
+        },
+        "Pitou Minou & Compagnons Hull, 1160 Boulevard Saint-Joseph, Gatineau": {
+            "resume": "Deux avis sont des spams proposant la suppression d'avis négatifs, ce qui constitue un problème de modération. Les 7 autres avis sont très positifs, saluant un service amical, professionnel et des conseils de qualité. Aucun problème récurrent lié à l'expérience client n'est identifié dans les avis authentiques.",
+            "points_cles": [
+                "Des clients mentionnent un service amical, professionnel et des conseils de qualité.",
+                "Plusieurs avis signalent une large variété de produits et un accueil chaleureux.",
+                "Des clients signalent la présence de spams proposant la suppression d'avis négatifs."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 9
+        },
+        "Pitou Minou & Compagnons Outaouais, 425 Boulevard La Verendrye Est, Gatineau": {
+            "resume": "Un avis indésirable (proposition de suppression d'avis) a été détecté, mais les 4 autres avis sont positifs. Plusieurs clients félicitent le personnel (Gen, Ginette) pour sa gentillesse et son professionnalisme. La propreté du magasin et la qualité des produits sont également soulignées.",
+            "points_cles": [
+                "Des clients mentionnent un avis suspect proposant la suppression d'avis négatifs contre paiement.",
+                "Plusieurs avis signalent un excellent service client, notamment de la part des employées Gen et Ginette.",
+                "Des clients mentionnent la propreté des lieux et la qualité des produits disponibles."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 5
+        },
+        "Pitou Minou & Compagnons St-Jérôme, 1093 Boulevard Jean-Baptiste-Rolland Ouest, Saint-Jérôme": {
+            "resume": "Aucun problème récurrent n'est signalé dans les 13 avis. Les clients mentionnent un service attentionné, des produits de qualité et un accueil chaleureux. Plusieurs avis soulignent la compétence du personnel et la propreté du magasin.",
+            "points_cles": [
+                "Des clients mentionnent un accueil chaleureux et un service personnalisé, notamment de la part d'employés nommés Manon et Annick.",
+                "Plusieurs avis signalent une large sélection de produits de qualité et un bon rapport qualité-prix.",
+                "Des clients soulignent la propreté du magasin et la présence d'animaux amicaux sur place."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 13
+        },
+        "Pitou Minou & Compagnons Queen Mary, 5326 Chemin Queen Mary, Montréal": {
+            "resume": "Un avis signale une tentative de suppression d'avis négatifs, ce qui est un problème éthique. Les autres avis sont très positifs, mentionnant un service amical, un personnel serviable et une grande sélection de produits. Aucun problème récurrent lié à la qualité du service n'est identifié dans les avis positifs.",
+            "points_cles": [
+                "Des clients mentionnent un service amical et serviable, avec des conseils personnalisés.",
+                "Plusieurs avis signalent une grande variété de produits pour animaux.",
+                "Un avis mentionne une offre de suppression d'avis négatifs contre rémunération."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 5
+        },
+        "Pitou Minou & Compagnons Westmount, 4498 Rue Sainte-Catherine O, Westmount": {
+            "resume": "Un client signale que son chien a été traumatisé pendant une semaine après un toilettage. Plusieurs avis mentionnent des prix élevés, mais la qualité du service et les conseils sont très appréciés. La livraison le vendredi et la politique de retour sur les aliments sont des points forts.",
+            "points_cles": [
+                "Des clients mentionnent que les prix sont élevés, mais que le service et la convivialité compensent.",
+                "Plusieurs avis signalent que le personnel est très compétent, notamment pour les conseils alimentaires et la prise en charge des animaux.",
+                "Un client signale un traumatisme chez son chien après un toilettage, ce qui indique un problème potentiel dans ce service."
+            ],
+            "tendance": "positive",
+            "recommandation": "Enquêter sur le service de toilettage pour identifier et corriger les causes du traumatisme signalé.",
+            "note_moyenne": 4.6,
+            "nb_avis_analyses": 10
+        },
+        "Pitou Minou et Compagnons Chelsea, 9 chemin Cross Loop, Chelsea": {
+            "resume": "Aucun problème récurrent n'est signalé dans les 10 avis analysés. Les clients mentionnent un accueil chaleureux, un personnel compétent et une bonne qualité de produits. La tendance est très positive.",
+            "points_cles": [
+                "Des clients mentionnent un accueil chaleureux et un service attentionné de la part du personnel et des propriétaires.",
+                "Plusieurs avis signalent une excellente connaissance des produits et des conseils personnalisés, notamment sur l'alimentation animale.",
+                "Des clients apprécient les services supplémentaires comme le service à l'auto et la présence d'animaux en magasin."
+            ],
+            "tendance": "positive",
+            "recommandation": "Mettre en place une demande systématique d'avis clients après chaque visite.",
+            "note_moyenne": 5.0,
+            "nb_avis_analyses": 10
+        }
+    }
+}

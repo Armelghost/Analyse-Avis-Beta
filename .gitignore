@@ -1,0 +1,34 @@
+# Environnement virtuel
+venv/
+env/
+.venv/
+
+# Fichiers compilés Python
+__pycache__/
+*.py[cod]
+*.so
+
+# Fichiers de logs et bases de données locales
+*.log
+*.sqlite3
+*.db
+
+# Fichiers de secrets (LE PLUS IMPORTANT)
+.env
+.secrets
+config.yaml.local
+*.pem
+*.key
+
+# Dossiers d'IDE
+.idea/
+.vscode/
+*.iml
+
+# Fichiers de données volumineux
+*.csv
+*.parquet
+/data/
+
+
+Récupération avis mensuel

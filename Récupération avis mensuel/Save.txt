@@ -1,0 +1,3 @@
+DEEPSEEK API KEY: "os.getenv('DEEPSEEK_API_KEY')"
+
+Claude code API Key: "os.getenv('DEEPSEEK_API_KEY')"

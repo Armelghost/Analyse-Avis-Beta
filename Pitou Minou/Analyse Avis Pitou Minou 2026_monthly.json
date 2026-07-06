@@ -1,0 +1,107 @@
+{
+    "2026-01": {
+        "nb_aspects": 98,
+        "nb_avis_uniques": 41,
+        "pct_positifs": 94.9,
+        "pct_negatifs": 5.1,
+        "top_themes_negatifs": {
+            "qualite_du_service": 1,
+            "politique_retour": 1,
+            "accueil_client": 1,
+            "programme_fidelite": 1,
+            "toilettage": 1
+        },
+        "top_themes_positifs": {
+            "qualite_du_service": 22,
+            "accueil_client": 20,
+            "disponibilite_produits": 9,
+            "professionnalisme": 9,
+            "conseil_client": 8
+        }
+    },
+    "2026-02": {
+        "nb_aspects": 86,
+        "nb_avis_uniques": 34,
+        "pct_positifs": 97.7,
+        "pct_negatifs": 1.2,
+        "top_themes_negatifs": {
+            "qualite_du_service": 1
+        },
+        "top_themes_positifs": {
+            "accueil_client": 18,
+            "qualite_du_service": 15,
+            "disponibilite_produits": 13,
+            "professionnalisme": 10,
+            "conseil_client": 6
+        }
+    },
+    "2026-03": {
+        "nb_aspects": 59,
+        "nb_avis_uniques": 27,
+        "pct_positifs": 86.4,
+        "pct_negatifs": 11.9,
+        "top_themes_negatifs": {
+            "qualite_du_service": 2,
+            "professionnalisme": 2,
+            "accueil_client": 1,
+            "politique_retour": 1,
+            "communication_claire": 1
+        },
+        "top_themes_positifs": {
+            "accueil_client": 14,
+            "qualite_du_service": 9,
+            "disponibilite_produits": 5,
+            "ambiance_magasin": 4,
+            "conseil_client": 3
+        }
+    },
+    "2026-04": {
+        "nb_aspects": 36,
+        "nb_avis_uniques": 19,
+        "pct_positifs": 88.9,
+        "pct_negatifs": 11.1,
+        "top_themes_negatifs": {
+            "qualite_du_service": 3,
+            "sante_animaux": 1
+        },
+        "top_themes_positifs": {
+            "qualite_du_service": 8,
+            "accueil_client": 5,
+            "conseil_client": 5,
+            "disponibilite_produits": 5,
+            "professionnalisme": 3
+        }
+    },
+    "2026-05": {
+        "nb_aspects": 64,
+        "nb_avis_uniques": 31,
+        "pct_positifs": 90.6,
+        "pct_negatifs": 6.2,
+        "top_themes_negatifs": {
+            "qualite_du_service": 4
+        },
+        "top_themes_positifs": {
+            "qualite_du_service": 14,
+            "accueil_client": 10,
+            "conseil_client": 8,
+            "toilettage": 7,
+            "professionnalisme": 6
+        }
+    },
+    "2026-06": {
+        "nb_aspects": 37,
+        "nb_avis_uniques": 19,
+        "pct_positifs": 94.6,
+        "pct_negatifs": 5.4,
+        "top_themes_negatifs": {
+            "qualite_du_service": 2
+        },
+        "top_themes_positifs": {
+            "qualite_du_service": 8,
+            "accueil_client": 6,
+            "toilettage": 6,
+            "professionnalisme": 5,
+            "disponibilite_produits": 3
+        }
+    }
+}
